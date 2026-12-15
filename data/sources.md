@@ -7,8 +7,8 @@ Checked: 2026-12-16.
 1. Lodging a bond  
    https://www.tenancy.govt.nz/rent-bond-and-bills/bond/about-lodging-a-bond/
 
-2. Refunding a bond  
-   https://www.tenancy.govt.nz/rent-bond-and-bills/bond/refunding-a-bond/
+2. Refunding a general bond  
+   https://www.tenancy.govt.nz/rent-bond-and-bills/bond/refunding-a-bond/refunding-a-general-bond/
 
 3. Rent increases and reductions  
    https://www.tenancy.govt.nz/rent-bond-and-bills/rent/increasing-rent/
