@@ -58,8 +58,16 @@ def make_chunks(text: str, metadata: dict[str, str]) -> list[dict[str, object]]:
         if end >= len(text):
             break
         next_start = max(start + 1, end - OVERLAP)
-        aligned = max(text.find(" ", next_start, end), text.find("\n", next_start, end))
-        start = aligned + 1 if aligned >= 0 else next_start
+
+        space_pos = text.find(" ", next_start, end)
+        newline_pos = text.find("\n", next_start, end)
+
+        valid_positions = [
+            pos for pos in (space_pos, newline_pos)
+            if pos >= 0
+        ]
+
+        start = min(valid_positions) + 1 if valid_positions else next_start
     return chunks
 
 

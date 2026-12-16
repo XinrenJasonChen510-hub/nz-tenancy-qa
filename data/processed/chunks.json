@@ -16,10 +16,10 @@
   },
   {
     "chunk_index": 2,
-    "start_char": 439,
+    "start_char": 430,
     "end_char": 898,
-    "char_count": 458,
-    "text": "The tenant must have an email address. When the landlord lodges the bond, they can nominate the tenant as a payee. The tenant will get an email with a link to pay.\nWhen a bond does not have to be lodged\nThe bond does not have to be lodged with Tenancy Services if:\nit is a boarding house tenancy, and the bond is 1 week’s rent or less\nthe tenancy is not covered by the Residential Tenancies Act 1986.\nBonds on properties leased by Community Housing Providers",
+    "char_count": 467,
+    "text": "do this.\nThe tenant must have an email address. When the landlord lodges the bond, they can nominate the tenant as a payee. The tenant will get an email with a link to pay.\nWhen a bond does not have to be lodged\nThe bond does not have to be lodged with Tenancy Services if:\nit is a boarding house tenancy, and the bond is 1 week’s rent or less\nthe tenancy is not covered by the Residential Tenancies Act 1986.\nBonds on properties leased by Community Housing Providers",
     "source": {
       "file": "01_bond_lodgement.txt",
       "title": "Lodging a bond",
@@ -31,10 +31,10 @@
   },
   {
     "chunk_index": 3,
-    "start_char": 898,
-    "end_char": 1352,
-    "char_count": 453,
-    "text": "There are several issues that need to be considered regarding bonds on properties leased by community housing providers from property owners. For more information, see the section ‘Preventing problems with bonds’.\nPreventing problems with bonds\nTimeframe to lodge a bond\nLandlords must lodge (deposit) the bond online with Tenancy Services. The timeframe to lodge the bond depends on who the tenant is paying the bond to.\nIf the tenant pays the landlord",
+    "start_char": 849,
+    "end_char": 1320,
+    "char_count": 470,
+    "text": "properties leased by Community Housing Providers\nThere are several issues that need to be considered regarding bonds on properties leased by community housing providers from property owners. For more information, see the section ‘Preventing problems with bonds’.\nPreventing problems with bonds\nTimeframe to lodge a bond\nLandlords must lodge (deposit) the bond online with Tenancy Services. The timeframe to lodge the bond depends on who the tenant is paying the bond to.",
     "source": {
       "file": "01_bond_lodgement.txt",
       "title": "Lodging a bond",
@@ -46,10 +46,10 @@
   },
   {
     "chunk_index": 4,
-    "start_char": 1320,
-    "end_char": 1805,
-    "char_count": 484,
-    "text": "If the tenant pays the landlord\nIf the tenant pays the bond to the landlord, the landlord must lodge (deposit) it with Tenancy Services within 23 working days of receiving it.\nThe landlord must lodge the bond within the required timeframe regardless of whether they lodge the bond in full or in instalments.\nInterpretation: working days –— Residential Tenancy Act 1986(external link)\nThe landlord could receive a financial penalty if they do not lodge the bond within 23 working days.",
+    "start_char": 1271,
+    "end_char": 1704,
+    "char_count": 432,
+    "text": "depends on who the tenant is paying the bond to.\nIf the tenant pays the landlord\nIf the tenant pays the bond to the landlord, the landlord must lodge (deposit) it with Tenancy Services within 23 working days of receiving it.\nThe landlord must lodge the bond within the required timeframe regardless of whether they lodge the bond in full or in instalments.\nInterpretation: working days –— Residential Tenancy Act 1986(external link)",
     "source": {
       "file": "01_bond_lodgement.txt",
       "title": "Lodging a bond",
@@ -61,10 +61,10 @@
   },
   {
     "chunk_index": 5,
-    "start_char": 1805,
-    "end_char": 2302,
-    "char_count": 496,
-    "text": "If the tenant is paying Tenancy Services\nIf the tenant is paying the bond to Tenancy Services, the landlord must:\nlodge the bond request with Tenancy Services, and\nnominate the tenant to pay the bond to Tenancy Services to complete the lodgement.\nThe bond must be lodged within the timeframe that was agreed between the landlord and the tenant.\nHow to lodge a bond\nThere are 2 ways landlords can lodge a bond. They can do this online, using:\ntheir property management software (PMS), or\nBond Hub.",
+    "start_char": 1657,
+    "end_char": 2150,
+    "char_count": 492,
+    "text": "–— Residential Tenancy Act 1986(external link)\nThe landlord could receive a financial penalty if they do not lodge the bond within 23 working days.\nIf the tenant is paying Tenancy Services\nIf the tenant is paying the bond to Tenancy Services, the landlord must:\nlodge the bond request with Tenancy Services, and\nnominate the tenant to pay the bond to Tenancy Services to complete the lodgement.\nThe bond must be lodged within the timeframe that was agreed between the landlord and the tenant.",
     "source": {
       "file": "01_bond_lodgement.txt",
       "title": "Lodging a bond",
@@ -76,10 +76,10 @@
   },
   {
     "chunk_index": 6,
-    "start_char": 2292,
-    "end_char": 2711,
-    "char_count": 418,
-    "text": "Bond Hub.\nProperty management software (PMS)\nIf the landlord uses PMS that is integrated with our system, they can lodge the new bond using that software.\nIt is easier to use this software if you are making bulk bond lodgements.\nUsing property management software for bonds\nBond Hub\nIf the landlord does not use software that is integrated with our system, they can use Bond Hub.\nUsing Bond Hub\nOnce the bond is lodged",
+    "start_char": 2102,
+    "end_char": 2575,
+    "char_count": 472,
+    "text": "was agreed between the landlord and the tenant.\nHow to lodge a bond\nThere are 2 ways landlords can lodge a bond. They can do this online, using:\ntheir property management software (PMS), or\nBond Hub.\nProperty management software (PMS)\nIf the landlord uses PMS that is integrated with our system, they can lodge the new bond using that software.\nIt is easier to use this software if you are making bulk bond lodgements.\nUsing property management software for bonds\nBond Hub",
     "source": {
       "file": "01_bond_lodgement.txt",
       "title": "Lodging a bond",
@@ -91,10 +91,10 @@
   },
   {
     "chunk_index": 7,
-    "start_char": 2672,
-    "end_char": 3095,
-    "char_count": 422,
-    "text": "Using Bond Hub\nOnce the bond is lodged\nThe landlord and tenant will get confirmation the bond has been successfully lodged. Tenancy Services will send confirmation by email or letter, depending on their contact preference.\nThe confirmation will include details about the bond lodgement. This includes the bond number, Landlord ID (for landlords) and Tenant Number (for tenants).\nTenant Numbers are unique for each tenancy.",
+    "start_char": 2527,
+    "end_char": 2959,
+    "char_count": 431,
+    "text": "property management software for bonds\nBond Hub\nIf the landlord does not use software that is integrated with our system, they can use Bond Hub.\nUsing Bond Hub\nOnce the bond is lodged\nThe landlord and tenant will get confirmation the bond has been successfully lodged. Tenancy Services will send confirmation by email or letter, depending on their contact preference.\nThe confirmation will include details about the bond lodgement.",
     "source": {
       "file": "01_bond_lodgement.txt",
       "title": "Lodging a bond",
@@ -106,10 +106,10 @@
   },
   {
     "chunk_index": 8,
-    "start_char": 3058,
+    "start_char": 2912,
     "end_char": 3244,
-    "char_count": 186,
-    "text": "Numbers are unique for each tenancy. Tenants should keep their Tenant Number safe and not share it with anyone, including their landlord and other tenants.\nLast updated: 27 November 2026",
+    "char_count": 332,
+    "text": "will include details about the bond lodgement. This includes the bond number, Landlord ID (for landlords) and Tenant Number (for tenants).\nTenant Numbers are unique for each tenancy. Tenants should keep their Tenant Number safe and not share it with anyone, including their landlord and other tenants.\nLast updated: 27 November 2026",
     "source": {
       "file": "01_bond_lodgement.txt",
       "title": "Lodging a bond",
@@ -136,10 +136,10 @@
   },
   {
     "chunk_index": 2,
-    "start_char": 491,
+    "start_char": 443,
     "end_char": 906,
-    "char_count": 414,
-    "text": "has no damage, other than fair wear and tear\ndoes not require any repairs\nhas no outstanding payments (for example, rent, or water charges)\nFor more information on the types of damage and who is responsible for it, check the page ‘Damage and repairs’.\nDamage and repairs\nPet-related damage\nIf there is a pet at the property that causes damage, all tenants on the tenancy agreement are responsible for paying costs.",
+    "char_count": 462,
+    "text": "meets the requirements of the tenancy agreement\nhas no damage, other than fair wear and tear\ndoes not require any repairs\nhas no outstanding payments (for example, rent, or water charges)\nFor more information on the types of damage and who is responsible for it, check the page ‘Damage and repairs’.\nDamage and repairs\nPet-related damage\nIf there is a pet at the property that causes damage, all tenants on the tenancy agreement are responsible for paying costs.",
     "source": {
       "file": "02_bond_refund.txt",
       "title": "Refunding a general bond",
@@ -151,10 +151,10 @@
   },
   {
     "chunk_index": 3,
-    "start_char": 906,
+    "start_char": 862,
     "end_char": 1359,
-    "char_count": 452,
-    "text": "If a pet bond was paid and this is not enough to cover costs, general bond can be used from all tenants who are on the tenancy agreement.\nIf the total amount of pet bond and general bond is not enough to cover costs, the tenants can agree to pay the landlord the difference.\nPet-related damage\nHow much of the bond can be refunded\nIf there is any money owed, the landlord will get the amount that is owed, and the tenant will get the rest.\nFor example:",
+    "char_count": 496,
+    "text": "agreement are responsible for paying costs.\nIf a pet bond was paid and this is not enough to cover costs, general bond can be used from all tenants who are on the tenancy agreement.\nIf the total amount of pet bond and general bond is not enough to cover costs, the tenants can agree to pay the landlord the difference.\nPet-related damage\nHow much of the bond can be refunded\nIf there is any money owed, the landlord will get the amount that is owed, and the tenant will get the rest.\nFor example:",
     "source": {
       "file": "02_bond_refund.txt",
       "title": "Refunding a general bond",
@@ -166,10 +166,10 @@
   },
   {
     "chunk_index": 4,
-    "start_char": 1346,
-    "end_char": 1832,
-    "char_count": 485,
-    "text": "For example:\nThe total general bond the tenant paid at the start of tenancy was $2,000.\nThere is property damage worth $1,500.\nThe landlord will get a refund of $1,500 and the tenant will get a refund of $500.\nIf the money owed is more than the general bond amount, the landlord will get a refund of the total bond amount to cover the costs. The tenant will not get a refund.\nA pet bond can also be used to help cover the rest of the costs if:\nthe landlord and tenant agree to this, or",
+    "start_char": 1312,
+    "end_char": 1790,
+    "char_count": 477,
+    "text": "and the tenant will get the rest.\nFor example:\nThe total general bond the tenant paid at the start of tenancy was $2,000.\nThere is property damage worth $1,500.\nThe landlord will get a refund of $1,500 and the tenant will get a refund of $500.\nIf the money owed is more than the general bond amount, the landlord will get a refund of the total bond amount to cover the costs. The tenant will not get a refund.\nA pet bond can also be used to help cover the rest of the costs if:",
     "source": {
       "file": "02_bond_refund.txt",
       "title": "Refunding a general bond",
@@ -181,10 +181,10 @@
   },
   {
     "chunk_index": 5,
-    "start_char": 1790,
-    "end_char": 2278,
-    "char_count": 487,
-    "text": "the landlord and tenant agree to this, or\nthe Tenancy Tribunal has ordered it.\nHow to get the bond refunded\nThe landlord submits the bond refund request online in Bond Hub. Landlords must be registered to Bond Hub to make these changes.\nBond Hub(external link)\nIf 1 tenant moves out\nIf 1 tenant is leaving but the tenancy is continuing, the departing tenant does not need to apply for a bond refund.\nThe tenants and landlord should agree on how to refund that tenant’s share of the bond.",
+    "start_char": 1742,
+    "end_char": 2190,
+    "char_count": 447,
+    "text": "be used to help cover the rest of the costs if:\nthe landlord and tenant agree to this, or\nthe Tenancy Tribunal has ordered it.\nHow to get the bond refunded\nThe landlord submits the bond refund request online in Bond Hub. Landlords must be registered to Bond Hub to make these changes.\nBond Hub(external link)\nIf 1 tenant moves out\nIf 1 tenant is leaving but the tenancy is continuing, the departing tenant does not need to apply for a bond refund.",
     "source": {
       "file": "02_bond_refund.txt",
       "title": "Refunding a general bond",
@@ -196,10 +196,10 @@
   },
   {
     "chunk_index": 6,
-    "start_char": 2231,
-    "end_char": 2700,
-    "char_count": 468,
-    "text": "how to refund that tenant’s share of the bond. It could be that:\nthe remaining or new tenant pays the departing tenant directly, or\nthe landlord arranges a refund to the departing tenant and then the new tenant can pay their share to the landlord.\nIf the departing tenant is being refunded by the landlord, the landlord needs to submit the refund request before submitting the change of tenant request in Bond Hub.\nChanging a tenant in Bond Hub\nIf all tenants move out",
+    "start_char": 2141,
+    "end_char": 2640,
+    "char_count": 499,
+    "text": "tenant does not need to apply for a bond refund.\nThe tenants and landlord should agree on how to refund that tenant’s share of the bond. It could be that:\nthe remaining or new tenant pays the departing tenant directly, or\nthe landlord arranges a refund to the departing tenant and then the new tenant can pay their share to the landlord.\nIf the departing tenant is being refunded by the landlord, the landlord needs to submit the refund request before submitting the change of tenant request in Bond",
     "source": {
       "file": "02_bond_refund.txt",
       "title": "Refunding a general bond",
@@ -211,10 +211,10 @@
   },
   {
     "chunk_index": 7,
-    "start_char": 2676,
+    "start_char": 2593,
     "end_char": 3028,
-    "char_count": 352,
-    "text": "If all tenants move out\nThe refund can be paid to 1 tenant or split between many tenants. A tenant can also choose to transfer their bond to a new landlord if they agree.\nThe landlord submits a bond refund in Bond Hub. All tenants listed in the tenancy must agree or disagree to the refund amount.\nManage a bond refund online\nLast updated: 26 June 2026",
+    "char_count": 435,
+    "text": "submitting the change of tenant request in Bond Hub.\nChanging a tenant in Bond Hub\nIf all tenants move out\nThe refund can be paid to 1 tenant or split between many tenants. A tenant can also choose to transfer their bond to a new landlord if they agree.\nThe landlord submits a bond refund in Bond Hub. All tenants listed in the tenancy must agree or disagree to the refund amount.\nManage a bond refund online\nLast updated: 26 June 2026",
     "source": {
       "file": "02_bond_refund.txt",
       "title": "Refunding a general bond",
@@ -241,10 +241,10 @@
   },
   {
     "chunk_index": 2,
-    "start_char": 495,
-    "end_char": 975,
-    "char_count": 479,
-    "text": "Guidance for rent negotiation discussions\nLandlords must give notice to increase rent\nA landlord must give their tenant at least 60 days’ written notice of a rent increase. Boarding house landlords must give their tenant at least 28 days’ written notice.\nThe 60 days’ written notice can be given in advance of the 12-month period. The rent increase can only take effect 12 months after the date the last rent increase took effect and 12 months after the date the tenancy started.",
+    "start_char": 447,
+    "end_char": 944,
+    "char_count": 497,
+    "text": "the correct notice and meet certain conditions.\nGuidance for rent negotiation discussions\nLandlords must give notice to increase rent\nA landlord must give their tenant at least 60 days’ written notice of a rent increase. Boarding house landlords must give their tenant at least 28 days’ written notice.\nThe 60 days’ written notice can be given in advance of the 12-month period. The rent increase can only take effect 12 months after the date the last rent increase took effect and 12 months after",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -256,10 +256,10 @@
   },
   {
     "chunk_index": 3,
-    "start_char": 975,
-    "end_char": 1463,
-    "char_count": 487,
-    "text": "The notice must be served in writing, say how much the rent is increasing to and the day the increased rent is due. The landlord should keep a copy of the notice. If the landlord does not give the correct notice they can:\nserve it again correctly\nask the tenant to let them extend the notice time so it is correct, or\napply to the Tenancy Tribunal to extend the notice if the tenant will not allow the landlord to extend it.\nServing notices\nLandlords decide how much to increase the rent",
+    "start_char": 899,
+    "end_char": 1395,
+    "char_count": 496,
+    "text": "rent increase took effect and 12 months after the date the tenancy started.\nThe notice must be served in writing, say how much the rent is increasing to and the day the increased rent is due. The landlord should keep a copy of the notice. If the landlord does not give the correct notice they can:\nserve it again correctly\nask the tenant to let them extend the notice time so it is correct, or\napply to the Tenancy Tribunal to extend the notice if the tenant will not allow the landlord to extend",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -271,10 +271,10 @@
   },
   {
     "chunk_index": 4,
-    "start_char": 1426,
-    "end_char": 1924,
-    "char_count": 497,
-    "text": "decide how much to increase the rent\nThe law does not limit how much landlords can increase rent by. It does say how it must be done, and what the tenant can do if they do not agree with the new rent amount.\nOur Market Rent online tool gives an indication of rental prices for similar properties in the same area.\nMarket rent\nThere is financial support available from Work and Income if you are struggling with rent payments. You may be eligible for the financial support if you meet the criteria.",
+    "start_char": 1347,
+    "end_char": 1752,
+    "char_count": 404,
+    "text": "the tenant will not allow the landlord to extend it.\nServing notices\nLandlords decide how much to increase the rent\nThe law does not limit how much landlords can increase rent by. It does say how it must be done, and what the tenant can do if they do not agree with the new rent amount.\nOur Market Rent online tool gives an indication of rental prices for similar properties in the same area.\nMarket rent",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -286,10 +286,10 @@
   },
   {
     "chunk_index": 5,
-    "start_char": 1924,
-    "end_char": 2396,
-    "char_count": 471,
-    "text": "Accommodation Supplement(external link)– Work and Income New Zealand\nRent increases can be agreed in some circumstances\nA landlord and tenant can agree to an increase in rent outside the 12-month period restriction if the landlord has done one of the following:\nimproved the property, which increases the value and benefits for the tenant. For example, adding a garage the tenants can use for storage and off-street parking\nimproved facilities or services for the tenant.",
+    "start_char": 1703,
+    "end_char": 2186,
+    "char_count": 482,
+    "text": "similar properties in the same area.\nMarket rent\nThere is financial support available from Work and Income if you are struggling with rent payments. You may be eligible for the financial support if you meet the criteria.\nAccommodation Supplement(external link)– Work and Income New Zealand\nRent increases can be agreed in some circumstances\nA landlord and tenant can agree to an increase in rent outside the 12-month period restriction if the landlord has done one of the following:",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -301,10 +301,10 @@
   },
   {
     "chunk_index": 6,
-    "start_char": 2357,
-    "end_char": 2850,
-    "char_count": 493,
-    "text": "facilities or services for the tenant. For example, an apartment building has a new pool facility available for tenant use. General or necessary repairs are not considered improvements\nchanged the tenancy agreement to benefit the tenant. For example, allowed an extra occupant.\nA landlord may apply to the Tenancy Tribunal to increase the rent if:\nthe tenant does not agree to increase the rent (and the landlord has improved the property other than general or necessary repairs or changed the",
+    "start_char": 2139,
+    "end_char": 2635,
+    "char_count": 495,
+    "text": "if the landlord has done one of the following:\nimproved the property, which increases the value and benefits for the tenant. For example, adding a garage the tenants can use for storage and off-street parking\nimproved facilities or services for the tenant. For example, an apartment building has a new pool facility available for tenant use. General or necessary repairs are not considered improvements\nchanged the tenancy agreement to benefit the tenant. For example, allowed an extra occupant.",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -316,10 +316,10 @@
   },
   {
     "chunk_index": 7,
-    "start_char": 2802,
-    "end_char": 3231,
-    "char_count": 428,
-    "text": "than general or necessary repairs or changed the tenancy agreement to benefit the tenant).\nthe landlord has had unforeseen expenses since the rent was last increased.\nIf the Tenancy Tribunal increases the rent for these reasons, this does not change the normal date the rent is reviewed or increased.\nLandlords and tenants should keep in contact and discuss any possible changes to the rent.\nLandlords can also increase the bond",
+    "start_char": 2587,
+    "end_char": 3079,
+    "char_count": 492,
+    "text": "tenant. For example, allowed an extra occupant.\nA landlord may apply to the Tenancy Tribunal to increase the rent if:\nthe tenant does not agree to increase the rent (and the landlord has improved the property other than general or necessary repairs or changed the tenancy agreement to benefit the tenant).\nthe landlord has had unforeseen expenses since the rent was last increased.\nIf the Tenancy Tribunal increases the rent for these reasons, this does not change the normal date the rent is",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -331,10 +331,10 @@
   },
   {
     "chunk_index": 8,
-    "start_char": 3194,
-    "end_char": 3684,
-    "char_count": 489,
-    "text": "Landlords can also increase the bond\nWhen a landlord increases the rent, they can ask the tenant to pay extra bond money. The additional bond must be lodged digitally using Bond Hub – ‘Top up an existing bond’\nLodge your bond using Bond Hub(external link)\nProperty management software can use software to lodge top-ups.\nTenants should pay the extra bond amount to the landlord when the rent increase takes effect. This must be lodged within 23 working days.\nCharging a bond\nRent reductions",
+    "start_char": 3031,
+    "end_char": 3514,
+    "char_count": 482,
+    "text": "this does not change the normal date the rent is reviewed or increased.\nLandlords and tenants should keep in contact and discuss any possible changes to the rent.\nLandlords can also increase the bond\nWhen a landlord increases the rent, they can ask the tenant to pay extra bond money. The additional bond must be lodged digitally using Bond Hub – ‘Top up an existing bond’\nLodge your bond using Bond Hub(external link)\nProperty management software can use software to lodge top-ups.",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -346,10 +346,10 @@
   },
   {
     "chunk_index": 9,
-    "start_char": 3652,
-    "end_char": 4101,
-    "char_count": 448,
-    "text": "Charging a bond\nRent reductions\nThe rent can also be reduced in certain situations.\nFor a specified period or event\nA landlord and a tenant may agree to a temporary reduction of the rent for a set period. For example, if a room is being repaired and cannot be used for a while.\nThis agreement should be in writing with the specified period and end date.\nOnce the period has ended or the work has finished, the rent goes back to the original amount.",
+    "start_char": 3470,
+    "end_char": 3930,
+    "char_count": 459,
+    "text": "software can use software to lodge top-ups.\nTenants should pay the extra bond amount to the landlord when the rent increase takes effect. This must be lodged within 23 working days.\nCharging a bond\nRent reductions\nThe rent can also be reduced in certain situations.\nFor a specified period or event\nA landlord and a tenant may agree to a temporary reduction of the rent for a set period. For example, if a room is being repaired and cannot be used for a while.",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -361,10 +361,10 @@
   },
   {
     "chunk_index": 10,
-    "start_char": 4058,
-    "end_char": 4467,
-    "char_count": 408,
-    "text": "the rent goes back to the original amount. This is not a rent increase and does not need notice.\nIf the rent is too high\nIf a landlord is charging a lot more than what is being charged for similar properties in the area, tenants should speak to the landlord to negotiate a reduction in rent. The tenant will need to have evidence that their rent is a lot higher than rent for similar houses in the same area.",
+    "start_char": 3883,
+    "end_char": 4350,
+    "char_count": 466,
+    "text": "being repaired and cannot be used for a while.\nThis agreement should be in writing with the specified period and end date.\nOnce the period has ended or the work has finished, the rent goes back to the original amount. This is not a rent increase and does not need notice.\nIf the rent is too high\nIf a landlord is charging a lot more than what is being charged for similar properties in the area, tenants should speak to the landlord to negotiate a reduction in rent.",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -376,10 +376,10 @@
   },
   {
     "chunk_index": 11,
-    "start_char": 4420,
-    "end_char": 4918,
-    "char_count": 498,
-    "text": "than rent for similar houses in the same area. If the landlord declines the rent reduction request, the tenant can apply to the Tenancy Tribunal.\nIf you have a fixed-term tenancy, you can only apply to the Tenancy Tribunal for a market rent review within:\n3 months of the beginning of the tenancy, or\n3 months of the date of the last rent review.\nMaking an application to the Tenancy Tribunal\nIf your tenant is struggling with living expenses such as power, gas, food and rent, Work and Income have",
+    "start_char": 4303,
+    "end_char": 4767,
+    "char_count": 463,
+    "text": "the landlord to negotiate a reduction in rent. The tenant will need to have evidence that their rent is a lot higher than rent for similar houses in the same area. If the landlord declines the rent reduction request, the tenant can apply to the Tenancy Tribunal.\nIf you have a fixed-term tenancy, you can only apply to the Tenancy Tribunal for a market rent review within:\n3 months of the beginning of the tenancy, or\n3 months of the date of the last rent review.",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -391,10 +391,10 @@
   },
   {
     "chunk_index": 12,
-    "start_char": 4871,
+    "start_char": 4718,
     "end_char": 5074,
-    "char_count": 203,
-    "text": "power, gas, food and rent, Work and Income have support available for tenants even if they are working.\nHelping with living expenses(external link)– Work and Income New Zealand\nLast updated: 29 July 2026",
+    "char_count": 356,
+    "text": "or\n3 months of the date of the last rent review.\nMaking an application to the Tenancy Tribunal\nIf your tenant is struggling with living expenses such as power, gas, food and rent, Work and Income have support available for tenants even if they are working.\nHelping with living expenses(external link)– Work and Income New Zealand\nLast updated: 29 July 2026",
     "source": {
       "file": "03_rent_increases.txt",
       "title": "Rent increases and reductions",
@@ -421,10 +421,10 @@
   },
   {
     "chunk_index": 2,
-    "start_char": 435,
-    "end_char": 926,
-    "char_count": 490,
-    "text": "a fixed-term tenancy\nYou cannot give notice to end a fixed-term tenancy early unless under certain circumstances. There are options available if both landlords and tenants want to end a fixed-term tenancy early.\nEnding a fixed-term tenancy early\nServing notice to end a tenancy\nIf you are a landlord or tenant serving notice to end a tenancy to the other party, you can serve the notice to their electronic address or PO box if it is provided.\nRead more about electronic address for service",
+    "start_char": 412,
+    "end_char": 879,
+    "char_count": 466,
+    "text": "Landlord\nTenant\nEnding a fixed-term tenancy\nYou cannot give notice to end a fixed-term tenancy early unless under certain circumstances. There are options available if both landlords and tenants want to end a fixed-term tenancy early.\nEnding a fixed-term tenancy early\nServing notice to end a tenancy\nIf you are a landlord or tenant serving notice to end a tenancy to the other party, you can serve the notice to their electronic address or PO box if it is provided.",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -436,10 +436,10 @@
   },
   {
     "chunk_index": 3,
-    "start_char": 884,
-    "end_char": 1359,
-    "char_count": 474,
-    "text": "more about electronic address for service\nEnding a periodic tenancy\nA landlord or tenant must give the appropriate notice to end a periodic tenancy.\nRead more about ending a periodic tenancy.\nWhen notice can be given\nNotice to end a periodic tenancy can be given on any day of any week, to end the tenancy on any day of any week. Notice to end a periodic tenancy can be given at any time after the tenancy agreement has been signed - even if the tenancy has not yet started.",
+    "start_char": 831,
+    "end_char": 1329,
+    "char_count": 498,
+    "text": "electronic address or PO box if it is provided.\nRead more about electronic address for service\nEnding a periodic tenancy\nA landlord or tenant must give the appropriate notice to end a periodic tenancy.\nRead more about ending a periodic tenancy.\nWhen notice can be given\nNotice to end a periodic tenancy can be given on any day of any week, to end the tenancy on any day of any week. Notice to end a periodic tenancy can be given at any time after the tenancy agreement has been signed - even if the",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -451,10 +451,10 @@
   },
   {
     "chunk_index": 4,
-    "start_char": 1359,
-    "end_char": 1857,
-    "char_count": 497,
-    "text": "The day of the week that the tenancy ends on does not have to match the day of the week the tenancy began on. It also does not need to match the day of the week the rent is normally paid on.\nRead more about serving notices\nEnding a build-to-rent 10 year tenancy\nEnding a build-to-rent 10 year tenancy\nA build-to-rent tenant who accepts a 10-year tenancy can give written notice of 56 days to terminate a tenancy.\nNotice to end a build-to-rent tenancy[DOCX, 95 KB]\nMore information on build-to-rent",
+    "start_char": 1282,
+    "end_char": 1772,
+    "char_count": 489,
+    "text": "tenancy agreement has been signed - even if the tenancy has not yet started.\nThe day of the week that the tenancy ends on does not have to match the day of the week the tenancy began on. It also does not need to match the day of the week the rent is normally paid on.\nRead more about serving notices\nEnding a build-to-rent 10 year tenancy\nEnding a build-to-rent 10 year tenancy\nA build-to-rent tenant who accepts a 10-year tenancy can give written notice of 56 days to terminate a tenancy.",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -466,10 +466,10 @@
   },
   {
     "chunk_index": 5,
-    "start_char": 1823,
-    "end_char": 2322,
-    "char_count": 499,
-    "text": "More information on build-to-rent\nEnding a service tenancy\nEnding a service tenancy\nA service tenancy normally ends when the tenant’s employment or engagement ends or is transferred. If the employment is not ending, the landlord or tenant will need to give notice to end the tenancy in accordance with periodic tenancies.\nRead more about service tenancies\nRetaliatory notice\nRetaliatory notice\nA ‘retaliatory notice’ is where a landlord gives a notice to a tenant to end a tenancy in retaliation for",
+    "start_char": 1730,
+    "end_char": 2217,
+    "char_count": 486,
+    "text": "notice of 56 days to terminate a tenancy.\nNotice to end a build-to-rent tenancy[DOCX, 95 KB]\nMore information on build-to-rent\nEnding a service tenancy\nEnding a service tenancy\nA service tenancy normally ends when the tenant’s employment or engagement ends or is transferred. If the employment is not ending, the landlord or tenant will need to give notice to end the tenancy in accordance with periodic tenancies.\nRead more about service tenancies\nRetaliatory notice\nRetaliatory notice",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -481,10 +481,10 @@
   },
   {
     "chunk_index": 6,
-    "start_char": 2275,
-    "end_char": 2756,
-    "char_count": 480,
-    "text": "to a tenant to end a tenancy in retaliation for a tenant standing up for their rights or in response to a regulatory authority exercising a statutory power. For example, if they make a complaint about the tenancy.\nIt is an unlawful act for a landlord to issue a retaliatory notice. The Tenancy Tribunal can award exemplary damages of up to $6,500 if a landlord does this.\nIf a landlord issues a retaliatory notice the tenant can apply to the Tribunal to have the notice set aside.",
+    "start_char": 2169,
+    "end_char": 2647,
+    "char_count": 477,
+    "text": "tenancies\nRetaliatory notice\nRetaliatory notice\nA ‘retaliatory notice’ is where a landlord gives a notice to a tenant to end a tenancy in retaliation for a tenant standing up for their rights or in response to a regulatory authority exercising a statutory power. For example, if they make a complaint about the tenancy.\nIt is an unlawful act for a landlord to issue a retaliatory notice. The Tenancy Tribunal can award exemplary damages of up to $6,500 if a landlord does this.",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -496,10 +496,10 @@
   },
   {
     "chunk_index": 7,
-    "start_char": 2756,
-    "end_char": 3184,
-    "char_count": 427,
-    "text": "Tenants must apply within 12 months of the notice being issued. If they apply within 28 working days of the notice being issued, then they can also request that the notice be set aside.\nWhen a tenant stays in the property after the tenancy ends\nWhen a tenant stays in the property after the tenancy ends\nSometimes a tenant does not move out of the property when the tenancy has ended. There could be different reasons for this.",
+    "start_char": 2598,
+    "end_char": 3060,
+    "char_count": 461,
+    "text": "damages of up to $6,500 if a landlord does this.\nIf a landlord issues a retaliatory notice the tenant can apply to the Tribunal to have the notice set aside.\nTenants must apply within 12 months of the notice being issued. If they apply within 28 working days of the notice being issued, then they can also request that the notice be set aside.\nWhen a tenant stays in the property after the tenancy ends\nWhen a tenant stays in the property after the tenancy ends",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -511,10 +511,10 @@
   },
   {
     "chunk_index": 8,
-    "start_char": 3141,
-    "end_char": 3632,
-    "char_count": 491,
-    "text": "There could be different reasons for this. The landlord should try to contact the tenant to find out why they have not moved out.\nSometimes landlords and tenants agree to extend the tenancy if the tenant’s having difficulty moving out in time. The landlord doesn’t have to agree to this though. If the tenant remains in the tenancy without the agreement of the landlord it is an unlawful act.\nIf a tenant refuses to move out after the tenancy has ended, the landlord can apply to the Tenancy",
+    "start_char": 3015,
+    "end_char": 3436,
+    "char_count": 420,
+    "text": "stays in the property after the tenancy ends\nSometimes a tenant does not move out of the property when the tenancy has ended. There could be different reasons for this. The landlord should try to contact the tenant to find out why they have not moved out.\nSometimes landlords and tenants agree to extend the tenancy if the tenant’s having difficulty moving out in time. The landlord doesn’t have to agree to this though.",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -526,10 +526,10 @@
   },
   {
     "chunk_index": 9,
-    "start_char": 3584,
-    "end_char": 4083,
+    "start_char": 3389,
+    "end_char": 3889,
     "char_count": 499,
-    "text": "has ended, the landlord can apply to the Tenancy Tribunal for help. The Tribunal can give an order that returns possession of the premises to the landlord. If the landlord suffers financially as a result of the tenant refusing to move out, the Tribunal can also order the tenant to pay them compensation.\nHow to apply to the Tenancy Tribunal\nIf the tenant stays at the property for more than 90 days after the tenancy ends without the landlord obtaining a possession order from the Tribunal, or more",
+    "text": "landlord doesn’t have to agree to this though. If the tenant remains in the tenancy without the agreement of the landlord it is an unlawful act.\nIf a tenant refuses to move out after the tenancy has ended, the landlord can apply to the Tenancy Tribunal for help. The Tribunal can give an order that returns possession of the premises to the landlord. If the landlord suffers financially as a result of the tenant refusing to move out, the Tribunal can also order the tenant to pay them compensation.",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -541,10 +541,10 @@
   },
   {
     "chunk_index": 10,
-    "start_char": 4038,
-    "end_char": 4501,
-    "char_count": 462,
-    "text": "a possession order from the Tribunal, or more than 90 days after getting a possession order, it will mean that the landlord has given them a new periodic tenancy. This means that the landlord needs to give the tenant a new notice to end the tenancy if they still want them to move out.\nDeath of a tenant\nDeath of a tenant\nIf there is only 1 tenant named on a tenancy agreement and they die, the tenancy ends on one of the following dates (whichever is earliest).",
+    "start_char": 3841,
+    "end_char": 4324,
+    "char_count": 482,
+    "text": "also order the tenant to pay them compensation.\nHow to apply to the Tenancy Tribunal\nIf the tenant stays at the property for more than 90 days after the tenancy ends without the landlord obtaining a possession order from the Tribunal, or more than 90 days after getting a possession order, it will mean that the landlord has given them a new periodic tenancy. This means that the landlord needs to give the tenant a new notice to end the tenancy if they still want them to move out.",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -556,10 +556,10 @@
   },
   {
     "chunk_index": 11,
-    "start_char": 4453,
-    "end_char": 4886,
-    "char_count": 432,
-    "text": "of the following dates (whichever is earliest). This also applies to fixed-term tenancies:\n21 days after the tenant’s personal representative or next of kin gives the landlord written notice of the tenant's death\n21 days after the landlord gives the tenant’s personal representative or next of kin written notice to leave the premises\na date agreed in writing by the landlord with the tenant’s personal representative or next of kin",
+    "start_char": 4275,
+    "end_char": 4774,
+    "char_count": 499,
+    "text": "the tenancy if they still want them to move out.\nDeath of a tenant\nDeath of a tenant\nIf there is only 1 tenant named on a tenancy agreement and they die, the tenancy ends on one of the following dates (whichever is earliest). This also applies to fixed-term tenancies:\n21 days after the tenant’s personal representative or next of kin gives the landlord written notice of the tenant's death\n21 days after the landlord gives the tenant’s personal representative or next of kin written notice to leave",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -571,10 +571,10 @@
   },
   {
     "chunk_index": 12,
-    "start_char": 4886,
-    "end_char": 5385,
-    "char_count": 499,
-    "text": "a date given by the Tenancy Tribunal on an application made by the landlord (this can be made without notice).\nService tenancy\nIf a tenant of a service tenancy dies and leaves a dependent living in the premises, the landlord must give at least 14 days' notice to end the tenancy. The landlord can give less notice in the following situations:\nIf the landlord's business needs to have a new employee in place in less than 14 days and there is no other accommodation available for that employee during",
+    "start_char": 4736,
+    "end_char": 5229,
+    "char_count": 492,
+    "text": "or next of kin written notice to leave the premises\na date agreed in writing by the landlord with the tenant’s personal representative or next of kin\na date given by the Tenancy Tribunal on an application made by the landlord (this can be made without notice).\nService tenancy\nIf a tenant of a service tenancy dies and leaves a dependent living in the premises, the landlord must give at least 14 days' notice to end the tenancy. The landlord can give less notice in the following situations:",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -586,10 +586,10 @@
   },
   {
     "chunk_index": 13,
-    "start_char": 5337,
-    "end_char": 5831,
-    "char_count": 493,
-    "text": "accommodation available for that employee during the 14 days. In this case, the landlord can give 5 days' notice.\nIf the Armed Forces need to use the property in less than 14 days.\nSection 53 (4) to (6) of the Residential Tenancies Act 1986 has more information about ending service tenancies if a tenant dies.\nRead Section 53 (5) of the Residential Tenancies Act 1986(external link)— Legislation New Zealand\nWhat to know when a tenancy ends\nWithdrawal from a tenancy following family violence",
+    "start_char": 5183,
+    "end_char": 5648,
+    "char_count": 464,
+    "text": "give less notice in the following situations:\nIf the landlord's business needs to have a new employee in place in less than 14 days and there is no other accommodation available for that employee during the 14 days. In this case, the landlord can give 5 days' notice.\nIf the Armed Forces need to use the property in less than 14 days.\nSection 53 (4) to (6) of the Residential Tenancies Act 1986 has more information about ending service tenancies if a tenant dies.",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -601,10 +601,10 @@
   },
   {
     "chunk_index": 14,
-    "start_char": 5831,
-    "end_char": 6274,
-    "char_count": 442,
-    "text": "Withdrawal from a tenancy following family violence\nIf a tenant, or a tenant’s dependant experiences family violence during a tenancy, the tenant can remove themselves from the tenancy by giving the landlord at least 2 days’ written notice in the approved form (with qualifying evidence of family violence) without financial penalty or the need for agreement from the landlord. This applies to both fixed-term and periodic tenancy agreements.",
+    "start_char": 5599,
+    "end_char": 6097,
+    "char_count": 498,
+    "text": "about ending service tenancies if a tenant dies.\nRead Section 53 (5) of the Residential Tenancies Act 1986(external link)— Legislation New Zealand\nWhat to know when a tenancy ends\nWithdrawal from a tenancy following family violence\nWithdrawal from a tenancy following family violence\nIf a tenant, or a tenant’s dependant experiences family violence during a tenancy, the tenant can remove themselves from the tenancy by giving the landlord at least 2 days’ written notice in the approved form (with",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -616,10 +616,10 @@
   },
   {
     "chunk_index": 15,
-    "start_char": 6225,
-    "end_char": 6721,
-    "char_count": 496,
-    "text": "both fixed-term and periodic tenancy agreements. Victims of family violence do not need to apply to the Tenancy Tribunal to end their tenancy.\nFind out more about withdrawal from a tenancy following family violence\nTermination by notice for physical assault by tenant\nTermination by notice for physical assault by tenant\nA landlord can give written notice of at least 14 days in the approved form to terminate a tenancy, if the tenant has physically assaulted the landlord, the owner, a member of",
+    "start_char": 6048,
+    "end_char": 6546,
+    "char_count": 497,
+    "text": "2 days’ written notice in the approved form (with qualifying evidence of family violence) without financial penalty or the need for agreement from the landlord. This applies to both fixed-term and periodic tenancy agreements. Victims of family violence do not need to apply to the Tenancy Tribunal to end their tenancy.\nFind out more about withdrawal from a tenancy following family violence\nTermination by notice for physical assault by tenant\nTermination by notice for physical assault by tenant",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -631,10 +631,10 @@
   },
   {
     "chunk_index": 16,
-    "start_char": 6675,
-    "end_char": 7146,
-    "char_count": 471,
-    "text": "assaulted the landlord, the owner, a member of the landlord or owner’s family, or the landlord’s agent, and the Police have filed a charge against the tenant in respect of the assault. Landlords will need to provide qualifying evidence of the charge being filed.\nFind out more about termination by notice for physical assault by tenant\nFor more information about ending a tenancy, see our easy to follow guide.\nWhat to know when a tenancy ends\nLast updated: 26 March 2026",
+    "start_char": 6505,
+    "end_char": 6938,
+    "char_count": 432,
+    "text": "by notice for physical assault by tenant\nA landlord can give written notice of at least 14 days in the approved form to terminate a tenancy, if the tenant has physically assaulted the landlord, the owner, a member of the landlord or owner’s family, or the landlord’s agent, and the Police have filed a charge against the tenant in respect of the assault. Landlords will need to provide qualifying evidence of the charge being filed.",
     "source": {
       "file": "04_ending_notice.txt",
       "title": "Giving notice to end a tenancy",
@@ -643,6 +643,21 @@
       "retrieved": "2026-12-16"
     },
     "id": "04_ending_notice-0016"
+  },
+  {
+    "chunk_index": 17,
+    "start_char": 6891,
+    "end_char": 7146,
+    "char_count": 255,
+    "text": "qualifying evidence of the charge being filed.\nFind out more about termination by notice for physical assault by tenant\nFor more information about ending a tenancy, see our easy to follow guide.\nWhat to know when a tenancy ends\nLast updated: 26 March 2026",
+    "source": {
+      "file": "04_ending_notice.txt",
+      "title": "Giving notice to end a tenancy",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/ending-a-tenancy/giving-notice-to-end-tenancy/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "04_ending_notice-0017"
   },
   {
     "chunk_index": 1,
@@ -661,10 +676,10 @@
   },
   {
     "chunk_index": 2,
-    "start_char": 492,
-    "end_char": 959,
-    "char_count": 466,
-    "text": "Fixed-term tenancy: A fixed-term tenancy cannot end early except in limited circumstances or when the parties agree.\nPeriodic tenancy: Notice to end a periodic tenancy must be in writing. It can be given on any day of the week, to end the tenancy on any day of the week. It must include specific details about the tenancy. If it is received by you from your landlord, it must provide at least 90 days’ notice unless it is relying on one of the limited circumstances.",
+    "start_char": 444,
+    "end_char": 943,
+    "char_count": 499,
+    "text": "depends on their reason for ending the tenancy.\nFixed-term tenancy: A fixed-term tenancy cannot end early except in limited circumstances or when the parties agree.\nPeriodic tenancy: Notice to end a periodic tenancy must be in writing. It can be given on any day of the week, to end the tenancy on any day of the week. It must include specific details about the tenancy. If it is received by you from your landlord, it must provide at least 90 days’ notice unless it is relying on one of the limited",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -676,10 +691,10 @@
   },
   {
     "chunk_index": 3,
-    "start_char": 911,
+    "start_char": 894,
     "end_char": 1333,
-    "char_count": 421,
-    "text": "is relying on one of the limited circumstances. A limited circumstance can allow for 42 days’ notice and the reason for ending the tenancy must be included.\nEnding a periodic tenancy\nFixed-term tenancy: To end a fixed-term tenancy at the fixed-term end-date, you need to give notice before it expires. If you want to end a fixed-term early, you will have to agree this with the landlord.\nEnding a fixed-term tenancy early",
+    "char_count": 438,
+    "text": "notice unless it is relying on one of the limited circumstances. A limited circumstance can allow for 42 days’ notice and the reason for ending the tenancy must be included.\nEnding a periodic tenancy\nFixed-term tenancy: To end a fixed-term tenancy at the fixed-term end-date, you need to give notice before it expires. If you want to end a fixed-term early, you will have to agree this with the landlord.\nEnding a fixed-term tenancy early",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -691,10 +706,10 @@
   },
   {
     "chunk_index": 4,
-    "start_char": 1299,
-    "end_char": 1797,
+    "start_char": 1285,
+    "end_char": 1782,
     "char_count": 497,
-    "text": "Ending a fixed-term tenancy early\nIf your landlord is selling the property they must get your permission to show potential buyers through the house.\nGiving notice to end a tenancy\nSelling the property\nRead more about give or receive notice to end the tenancy\nStep 2\nFinalise rent and bills\nBefore moving out, you will need to make your final rent payment, settle any other debts in relation to the property, and cancel any services connected to the property, such as electricity, gas and internet.",
+    "text": "the landlord.\nEnding a fixed-term tenancy early\nIf your landlord is selling the property they must get your permission to show potential buyers through the house.\nGiving notice to end a tenancy\nSelling the property\nRead more about give or receive notice to end the tenancy\nStep 2\nFinalise rent and bills\nBefore moving out, you will need to make your final rent payment, settle any other debts in relation to the property, and cancel any services connected to the property, such as electricity, gas",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -706,10 +721,10 @@
   },
   {
     "chunk_index": 5,
-    "start_char": 1797,
-    "end_char": 2264,
-    "char_count": 466,
-    "text": "You will need to pay the rent up to (and including) the final day of the tenancy.\nIf you pay for water, record the water meter reading on the final day of the tenancy. Do this after you have moved everything out and have finished cleaning the property.\nYou can also take a final meter reading for electricity.\nUtilities and other payments\nRead more about finalise rent and bills\nStep 3\nMove out and clean the property\nWhen moving out, leave the place clean and tidy.",
+    "start_char": 1741,
+    "end_char": 2215,
+    "char_count": 473,
+    "text": "to the property, such as electricity, gas and internet.\nYou will need to pay the rent up to (and including) the final day of the tenancy.\nIf you pay for water, record the water meter reading on the final day of the tenancy. Do this after you have moved everything out and have finished cleaning the property.\nYou can also take a final meter reading for electricity.\nUtilities and other payments\nRead more about finalise rent and bills\nStep 3\nMove out and clean the property",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -721,10 +736,10 @@
   },
   {
     "chunk_index": 6,
-    "start_char": 2220,
+    "start_char": 2166,
     "end_char": 2633,
-    "char_count": 412,
-    "text": "moving out, leave the place clean and tidy. Remove all of your belongings and take away your rubbish.\nThe property needs to be reasonably clean and tidy when you leave. You do not always have to get the carpet professionally cleaned unless this is needed to bring your property up to this standard. This may be an unenforceable clause even if it is in your tenancy agreement.\nFind out about unenforceable clauses",
+    "char_count": 466,
+    "text": "and bills\nStep 3\nMove out and clean the property\nWhen moving out, leave the place clean and tidy. Remove all of your belongings and take away your rubbish.\nThe property needs to be reasonably clean and tidy when you leave. You do not always have to get the carpet professionally cleaned unless this is needed to bring your property up to this standard. This may be an unenforceable clause even if it is in your tenancy agreement.\nFind out about unenforceable clauses",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -736,10 +751,10 @@
   },
   {
     "chunk_index": 7,
-    "start_char": 2596,
+    "start_char": 2585,
     "end_char": 3074,
-    "char_count": 477,
-    "text": "Find out about unenforceable clauses\nLeave behind anything the landlord provided for you to use during the tenancy, such as furniture and appliances. You should return all the keys to the landlord.\nIf you made any minor changes to the property, the change must be returned to substantially the same condition as before (unless the landlord agrees an installation or change can stay).\nTenants making changes to the property\nRead more about move out and clean the property\nStep 4",
+    "char_count": 488,
+    "text": "agreement.\nFind out about unenforceable clauses\nLeave behind anything the landlord provided for you to use during the tenancy, such as furniture and appliances. You should return all the keys to the landlord.\nIf you made any minor changes to the property, the change must be returned to substantially the same condition as before (unless the landlord agrees an installation or change can stay).\nTenants making changes to the property\nRead more about move out and clean the property\nStep 4",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -751,10 +766,10 @@
   },
   {
     "chunk_index": 8,
-    "start_char": 3067,
-    "end_char": 3534,
-    "char_count": 466,
-    "text": "Step 4\nTake part in the final inspection\nYou should arrange a time to make a final inspection with your landlord. Most landlords will want to do the final inspection before they agree to refund the bond.\nIf possible, the final inspection should happen once you have moved all your belongings out and finished cleaning the property. If you cannot do the inspection together with the landlord, you should each do your own. It is a good idea to take photos.\nInspections",
+    "start_char": 3029,
+    "end_char": 3522,
+    "char_count": 492,
+    "text": "about move out and clean the property\nStep 4\nTake part in the final inspection\nYou should arrange a time to make a final inspection with your landlord. Most landlords will want to do the final inspection before they agree to refund the bond.\nIf possible, the final inspection should happen once you have moved all your belongings out and finished cleaning the property. If you cannot do the inspection together with the landlord, you should each do your own. It is a good idea to take photos.",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -766,10 +781,10 @@
   },
   {
     "chunk_index": 9,
-    "start_char": 3522,
-    "end_char": 4001,
-    "char_count": 478,
-    "text": "Inspections\nRead more about take part in the final inspection\nStep 5\nRequest a refund of your bond\nYour landlord can submit the bond refund in Bond Hub. Once they submit the bond refund request, you will receive a notification to confirm the amounts to refund.\nYou will need your tenant number, which is in the format Tenant-12345678.\nIf there is unpaid rent or other outstanding costs, you will need to pay these or agree with the landlord that the bond be reduced accordingly.",
+    "start_char": 3475,
+    "end_char": 3971,
+    "char_count": 496,
+    "text": "do your own. It is a good idea to take photos.\nInspections\nRead more about take part in the final inspection\nStep 5\nRequest a refund of your bond\nYour landlord can submit the bond refund in Bond Hub. Once they submit the bond refund request, you will receive a notification to confirm the amounts to refund.\nYou will need your tenant number, which is in the format Tenant-12345678.\nIf there is unpaid rent or other outstanding costs, you will need to pay these or agree with the landlord that the",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -781,10 +796,10 @@
   },
   {
     "chunk_index": 10,
-    "start_char": 4001,
-    "end_char": 4498,
-    "char_count": 497,
-    "text": "You should only accept the bond amount if you agree with the amount to be refunded to you. If you do not agree with the amount, speak to your landlord first and come to an agreement between yourselves.\nRefunding a bond\nIf you still cannot agree there are different options for managing a dispute.\nDisputes\nRead more about request a refund of your bond\nStep 6\nGive the landlord your contact details\nLeave the landlord with contact details so that mail can be forwarded to you and the landlord knows",
+    "start_char": 3923,
+    "end_char": 4399,
+    "char_count": 475,
+    "text": "to pay these or agree with the landlord that the bond be reduced accordingly.\nYou should only accept the bond amount if you agree with the amount to be refunded to you. If you do not agree with the amount, speak to your landlord first and come to an agreement between yourselves.\nRefunding a bond\nIf you still cannot agree there are different options for managing a dispute.\nDisputes\nRead more about request a refund of your bond\nStep 6\nGive the landlord your contact details",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -796,10 +811,10 @@
   },
   {
     "chunk_index": 11,
-    "start_char": 4452,
-    "end_char": 4938,
-    "char_count": 485,
-    "text": "can be forwarded to you and the landlord knows how to contact you about bond. You should also make sure your contact details are up to date with Tenancy Services for any bond matters.\nThis is also a good time to ask your landlord if they are willing to give you a reference for future tenancies.\nWhat's next\nNext steps\nOnce you have moved out and received your bond refund that is the end of the tenancy. If you have any further issues, you can find out how best to deal with disputes.",
+    "start_char": 4353,
+    "end_char": 4771,
+    "char_count": 417,
+    "text": "Step 6\nGive the landlord your contact details\nLeave the landlord with contact details so that mail can be forwarded to you and the landlord knows how to contact you about bond. You should also make sure your contact details are up to date with Tenancy Services for any bond matters.\nThis is also a good time to ask your landlord if they are willing to give you a reference for future tenancies.\nWhat's next\nNext steps",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -811,10 +826,10 @@
   },
   {
     "chunk_index": 12,
-    "start_char": 4938,
+    "start_char": 4726,
     "end_char": 5165,
-    "char_count": 227,
-    "text": "The information on this website can help you if you have any issues or disputes at the end of this process.\nFind out more about:\nDisputes\nRefunding a bond\nAbandoned goods\nRead more about next steps\nLast updated: 30 January 2025",
+    "char_count": 439,
+    "text": "for future tenancies.\nWhat's next\nNext steps\nOnce you have moved out and received your bond refund that is the end of the tenancy. If you have any further issues, you can find out how best to deal with disputes.\nThe information on this website can help you if you have any issues or disputes at the end of this process.\nFind out more about:\nDisputes\nRefunding a bond\nAbandoned goods\nRead more about next steps\nLast updated: 30 January 2025",
     "source": {
       "file": "05_tenant_ending_process.txt",
       "title": "Tenants: ending a tenancy process",
@@ -841,10 +856,10 @@
   },
   {
     "chunk_index": 2,
-    "start_char": 393,
+    "start_char": 357,
     "end_char": 798,
-    "char_count": 404,
-    "text": "Inspections\nA landlord cannot give notice to end a tenancy because the tenant has asked for repair or maintenance work to be done. This is called a retaliatory notice and is an unlawful act.\nRetaliatory notice\nRubbish removal\nTenants are responsible for keeping the property reasonably clean and tidy from the start to the end of the tenancy. This includes the removal of their rubbish from the property.",
+    "char_count": 440,
+    "text": "if you cannot do the work yourself.\nInspections\nA landlord cannot give notice to end a tenancy because the tenant has asked for repair or maintenance work to be done. This is called a retaliatory notice and is an unlawful act.\nRetaliatory notice\nRubbish removal\nTenants are responsible for keeping the property reasonably clean and tidy from the start to the end of the tenancy. This includes the removal of their rubbish from the property.",
     "source": {
       "file": "06_maintenance.txt",
       "title": "General maintenance responsibilities",
@@ -856,10 +871,10 @@
   },
   {
     "chunk_index": 3,
-    "start_char": 798,
-    "end_char": 1276,
-    "char_count": 477,
-    "text": "Where the local council has supplied rubbish or recycling bins for the property, the landlord should pass these services on to the tenants. If the cost for the bins/service is part of the rates and not on a per usage basis, it is the landlord's cost. The landlord is not required to provide more or better rubbish facilities for the tenant, but they can choose to.\nIf the local council does not provide bins or bags for rubbish/recycling, the tenant will need to buy their own.",
+    "start_char": 750,
+    "end_char": 1163,
+    "char_count": 412,
+    "text": "the removal of their rubbish from the property.\nWhere the local council has supplied rubbish or recycling bins for the property, the landlord should pass these services on to the tenants. If the cost for the bins/service is part of the rates and not on a per usage basis, it is the landlord's cost. The landlord is not required to provide more or better rubbish facilities for the tenant, but they can choose to.",
     "source": {
       "file": "06_maintenance.txt",
       "title": "General maintenance responsibilities",
@@ -871,10 +886,10 @@
   },
   {
     "chunk_index": 4,
-    "start_char": 1276,
-    "end_char": 1767,
-    "char_count": 490,
-    "text": "If the bins go missing through no fault of the tenant, the landlord needs to arrange a replacement through the local council.\nLandlord responsibilities for indoor maintenance\nChimneys\nCleaning the chimney is usually the landlord’s responsibility. The tenant is responsible for cleaning the ashes from the hearth. The landlord may wish to have the chimney swept and checked at least annually to make sure this is safe. Some insurance policies will not cover the property unless this is done.",
+    "start_char": 1123,
+    "end_char": 1589,
+    "char_count": 465,
+    "text": "for the tenant, but they can choose to.\nIf the local council does not provide bins or bags for rubbish/recycling, the tenant will need to buy their own.\nIf the bins go missing through no fault of the tenant, the landlord needs to arrange a replacement through the local council.\nLandlord responsibilities for indoor maintenance\nChimneys\nCleaning the chimney is usually the landlord’s responsibility. The tenant is responsible for cleaning the ashes from the hearth.",
     "source": {
       "file": "06_maintenance.txt",
       "title": "General maintenance responsibilities",
@@ -886,10 +901,10 @@
   },
   {
     "chunk_index": 5,
-    "start_char": 1767,
-    "end_char": 2206,
-    "char_count": 438,
-    "text": "Ducted heating and ventilation systems\nLandlords are responsible for servicing any ducted heating and ventilation systems. Tenants should regularly ventilate the home by opening doors and windows to let fresh air in (even in winter). This helps maintain healthy air inside the house and reduces the amount of moisture, making the house easier to heat and less likely to grow mould.\nLandlords and tenants can be responsible for light bulbs",
+    "start_char": 1549,
+    "end_char": 2001,
+    "char_count": 451,
+    "text": "for cleaning the ashes from the hearth. The landlord may wish to have the chimney swept and checked at least annually to make sure this is safe. Some insurance policies will not cover the property unless this is done.\nDucted heating and ventilation systems\nLandlords are responsible for servicing any ducted heating and ventilation systems. Tenants should regularly ventilate the home by opening doors and windows to let fresh air in (even in winter).",
     "source": {
       "file": "06_maintenance.txt",
       "title": "General maintenance responsibilities",
@@ -901,10 +916,10 @@
   },
   {
     "chunk_index": 6,
-    "start_char": 2206,
-    "end_char": 2671,
-    "char_count": 464,
-    "text": "The Residential Tenancies Act 1986 does not cover who is responsible for supplying or replacing light bulbs.\nIt’s a good idea to talk about this at the start of the tenancy and note what you agree in the tenancy agreement. It may be that the landlord supplies working light bulbs at the start of the tenancy, and the tenant replaces any that stop working.\nAs non-standard light bulbs can be more expensive or harder to fit, the landlord may agree to pay for these.",
+    "start_char": 1955,
+    "end_char": 2429,
+    "char_count": 473,
+    "text": "windows to let fresh air in (even in winter). This helps maintain healthy air inside the house and reduces the amount of moisture, making the house easier to heat and less likely to grow mould.\nLandlords and tenants can be responsible for light bulbs\nThe Residential Tenancies Act 1986 does not cover who is responsible for supplying or replacing light bulbs.\nIt’s a good idea to talk about this at the start of the tenancy and note what you agree in the tenancy agreement.",
     "source": {
       "file": "06_maintenance.txt",
       "title": "General maintenance responsibilities",
@@ -916,10 +931,10 @@
   },
   {
     "chunk_index": 7,
-    "start_char": 2671,
-    "end_char": 3148,
-    "char_count": 476,
-    "text": "Landlords and tenants should maintain the outside of the house\nThe landlord is usually responsible for outside cleaning and maintenance tasks. This includes tasks such as washing the house or cleaning the gutters.\nThe tenant can do outside cleaning tasks like window cleaning, as they are responsible for keeping the property reasonably clean and tidy. This only applies if the windows are accessible. It does not include windows for apartment buildings or multi-level houses.",
+    "start_char": 2383,
+    "end_char": 2814,
+    "char_count": 430,
+    "text": "note what you agree in the tenancy agreement. It may be that the landlord supplies working light bulbs at the start of the tenancy, and the tenant replaces any that stop working.\nAs non-standard light bulbs can be more expensive or harder to fit, the landlord may agree to pay for these.\nLandlords and tenants should maintain the outside of the house\nThe landlord is usually responsible for outside cleaning and maintenance tasks.",
     "source": {
       "file": "06_maintenance.txt",
       "title": "General maintenance responsibilities",
@@ -931,10 +946,10 @@
   },
   {
     "chunk_index": 8,
-    "start_char": 3101,
-    "end_char": 3557,
-    "char_count": 455,
-    "text": "for apartment buildings or multi-level houses. It is a good idea to discuss this at the start of the tenancy and note what is agreed on the tenancy agreement.\nMethamphetamine (“meth”) testing\nAny person (including landlords and tenants) can carry out a screening assessment on a property to check for the presence of meth residue. For a screening assessment to be valid, it must use an approved testing method and have its instructions followed correctly.",
+    "start_char": 2770,
+    "end_char": 3260,
+    "char_count": 489,
+    "text": "for outside cleaning and maintenance tasks. This includes tasks such as washing the house or cleaning the gutters.\nThe tenant can do outside cleaning tasks like window cleaning, as they are responsible for keeping the property reasonably clean and tidy. This only applies if the windows are accessible. It does not include windows for apartment buildings or multi-level houses. It is a good idea to discuss this at the start of the tenancy and note what is agreed on the tenancy agreement.",
     "source": {
       "file": "06_maintenance.txt",
       "title": "General maintenance responsibilities",
@@ -946,10 +961,10 @@
   },
   {
     "chunk_index": 9,
-    "start_char": 3557,
-    "end_char": 3930,
-    "char_count": 373,
-    "text": "If a landlord is made aware of a valid screening assessment that shows the property is contaminated with meth, they are required to arrange for more detailed meth testing. This may require the landlord to decontaminate the property if the results of this detailed test confirms that the property is contaminated.\nGuidelines on meth contamination\nLast updated: 16 April 2026",
+    "start_char": 3214,
+    "end_char": 3705,
+    "char_count": 491,
+    "text": "note what is agreed on the tenancy agreement.\nMethamphetamine (“meth”) testing\nAny person (including landlords and tenants) can carry out a screening assessment on a property to check for the presence of meth residue. For a screening assessment to be valid, it must use an approved testing method and have its instructions followed correctly.\nIf a landlord is made aware of a valid screening assessment that shows the property is contaminated with meth, they are required to arrange for more",
     "source": {
       "file": "06_maintenance.txt",
       "title": "General maintenance responsibilities",
@@ -958,6 +973,21 @@
       "retrieved": "2026-12-16"
     },
     "id": "06_maintenance-0009"
+  },
+  {
+    "chunk_index": 10,
+    "start_char": 3657,
+    "end_char": 3930,
+    "char_count": 273,
+    "text": "with meth, they are required to arrange for more detailed meth testing. This may require the landlord to decontaminate the property if the results of this detailed test confirms that the property is contaminated.\nGuidelines on meth contamination\nLast updated: 16 April 2026",
+    "source": {
+      "file": "06_maintenance.txt",
+      "title": "General maintenance responsibilities",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/maintenance-and-inspections/regular-maintenance/maintaining-the-property/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "06_maintenance-0010"
   },
   {
     "chunk_index": 1,
@@ -976,10 +1006,10 @@
   },
   {
     "chunk_index": 2,
-    "start_char": 409,
-    "end_char": 906,
-    "char_count": 497,
-    "text": "What the tenant’s not responsible for\nThe tenant is not responsible for repairs or damage from burglaries, natural events (such as storms, floods and earthquakes), or fair wear and tear.\nWho is responsible for fixing damage depends on who caused it\nWho is responsible for fixing damage depends on who caused it\nTenants need to tell the landlord if they know of any damage or need for repairs. If the tenant does not notify the landlord as soon as possible the landlord may be able to claim some of",
+    "start_char": 405,
+    "end_char": 903,
+    "char_count": 498,
+    "text": "for\nWhat the tenant’s not responsible for\nThe tenant is not responsible for repairs or damage from burglaries, natural events (such as storms, floods and earthquakes), or fair wear and tear.\nWho is responsible for fixing damage depends on who caused it\nWho is responsible for fixing damage depends on who caused it\nTenants need to tell the landlord if they know of any damage or need for repairs. If the tenant does not notify the landlord as soon as possible the landlord may be able to claim some",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -991,10 +1021,10 @@
   },
   {
     "chunk_index": 3,
-    "start_char": 865,
+    "start_char": 856,
     "end_char": 1279,
-    "char_count": 413,
-    "text": "the landlord may be able to claim some of the costs of repairing the damage from the tenant if it gets worse.\nIf a landlord or their property manager damages a tenant’s goods, the tenant can ask them to repair those goods, or to pay the cost of replacement or repair.\nIntentional damage\nIf a tenant (or their invited guests) causes intentional damage to the landlord’s property, the tenant must tell the landlord.",
+    "char_count": 422,
+    "text": "possible the landlord may be able to claim some of the costs of repairing the damage from the tenant if it gets worse.\nIf a landlord or their property manager damages a tenant’s goods, the tenant can ask them to repair those goods, or to pay the cost of replacement or repair.\nIntentional damage\nIf a tenant (or their invited guests) causes intentional damage to the landlord’s property, the tenant must tell the landlord.",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1036,10 +1066,10 @@
   },
   {
     "chunk_index": 6,
-    "start_char": 2177,
-    "end_char": 2663,
-    "char_count": 485,
-    "text": "careless (and not intentional), or\nneither careless nor intentional.\nIf the damage is neither careless nor intentional, the tenant is not liable.\nIf you are a tenant renting a rental property and are liable for damages, you may be able to receive financial support from Work and Income.\nHousing costs – Work and Income New Zealand(external link)\nYou should support your application by including copies of:\nrelevant insurance policies\nphotos of the damage\nreceipts or quotes for repair.",
+    "start_char": 2131,
+    "end_char": 2611,
+    "char_count": 479,
+    "text": "tenant must prove that the damage was either:\ncareless (and not intentional), or\nneither careless nor intentional.\nIf the damage is neither careless nor intentional, the tenant is not liable.\nIf you are a tenant renting a rental property and are liable for damages, you may be able to receive financial support from Work and Income.\nHousing costs – Work and Income New Zealand(external link)\nYou should support your application by including copies of:\nrelevant insurance policies",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1051,10 +1081,10 @@
   },
   {
     "chunk_index": 7,
-    "start_char": 2632,
+    "start_char": 2562,
     "end_char": 3033,
-    "char_count": 400,
-    "text": "receipts or quotes for repair.\nMethamphetamine (“meth”) contamination in a property\nMethamphetamine (“meth”) contamination in a property\nAny person (including landlords and tenants) can carry out a screening assessment on a property to check for the presence of meth residue. For a screening assessment to be valid, it must use an approved testing method and have its instructions followed correctly.",
+    "char_count": 470,
+    "text": "including copies of:\nrelevant insurance policies\nphotos of the damage\nreceipts or quotes for repair.\nMethamphetamine (“meth”) contamination in a property\nMethamphetamine (“meth”) contamination in a property\nAny person (including landlords and tenants) can carry out a screening assessment on a property to check for the presence of meth residue. For a screening assessment to be valid, it must use an approved testing method and have its instructions followed correctly.",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1066,10 +1096,10 @@
   },
   {
     "chunk_index": 8,
-    "start_char": 3033,
+    "start_char": 2987,
     "end_char": 3483,
-    "char_count": 449,
-    "text": "If a landlord is made aware of a valid screening assessment that shows the property is contaminated with meth, they are required to arrange for more detailed meth testing. This may require the landlord to decontaminate the property if the results of this detailed test confirms that the property is contaminated.\nGuidelines on meth contamination\nIf the contamination was caused by a tenant or their guests, this can be considered intentional damage.",
+    "char_count": 495,
+    "text": "and have its instructions followed correctly.\nIf a landlord is made aware of a valid screening assessment that shows the property is contaminated with meth, they are required to arrange for more detailed meth testing. This may require the landlord to decontaminate the property if the results of this detailed test confirms that the property is contaminated.\nGuidelines on meth contamination\nIf the contamination was caused by a tenant or their guests, this can be considered intentional damage.",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1096,10 +1126,10 @@
   },
   {
     "chunk_index": 10,
-    "start_char": 3915,
-    "end_char": 4407,
-    "char_count": 491,
-    "text": "Fair wear and tear\nFair wear and tear\nFair wear and tear refers to the gradual deterioration of things that are used regularly in a property when people or pets live in it.\nA tenant is not responsible for normal fair wear and tear to the property or any chattels provided by the landlord when they use them normally. The tenant is responsible for any intentional or careless damage.\nAn example of this would be where a stove element wears out from normal cooking. This is fair wear and tear.",
+    "start_char": 3886,
+    "end_char": 4379,
+    "char_count": 492,
+    "text": "let the landlord know first.\nFair wear and tear\nFair wear and tear\nFair wear and tear refers to the gradual deterioration of things that are used regularly in a property when people or pets live in it.\nA tenant is not responsible for normal fair wear and tear to the property or any chattels provided by the landlord when they use them normally. The tenant is responsible for any intentional or careless damage.\nAn example of this would be where a stove element wears out from normal cooking.",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1111,10 +1141,10 @@
   },
   {
     "chunk_index": 11,
-    "start_char": 4358,
+    "start_char": 4332,
     "end_char": 4828,
-    "char_count": 469,
-    "text": "from normal cooking. This is fair wear and tear. However, if the stove was being used to heat the kitchen and stopped working properly, this would not be considered normal use.\nExamples of what is usually considered fair wear and tear are:\nflooring getting worn\ntaps and washers in the kitchen, bathroom or laundry wearing out or leaking.\nExamples of what is not normally considered fair wear and tear are:\nburn marks or drink stains on the carpet\ndrawing on wallpaper.",
+    "char_count": 495,
+    "text": "a stove element wears out from normal cooking. This is fair wear and tear. However, if the stove was being used to heat the kitchen and stopped working properly, this would not be considered normal use.\nExamples of what is usually considered fair wear and tear are:\nflooring getting worn\ntaps and washers in the kitchen, bathroom or laundry wearing out or leaking.\nExamples of what is not normally considered fair wear and tear are:\nburn marks or drink stains on the carpet\ndrawing on wallpaper.",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1126,10 +1156,10 @@
   },
   {
     "chunk_index": 12,
-    "start_char": 4806,
+    "start_char": 4779,
     "end_char": 5252,
-    "char_count": 445,
-    "text": "drawing on wallpaper.\nMaintenance and repair tips for landlords and tenants\nMaintenance and repair tips for landlords and tenants\nAct as soon as you know something needs to be repaired or maintained.\nTalk to each other and discuss what should be done and when. If you are a landlord, make sure you give correct notice before you or your contractors arrive.\nIf necessary, take steps to limit damage or loss before maintenance or repairs are done.",
+    "char_count": 472,
+    "text": "drink stains on the carpet\ndrawing on wallpaper.\nMaintenance and repair tips for landlords and tenants\nMaintenance and repair tips for landlords and tenants\nAct as soon as you know something needs to be repaired or maintained.\nTalk to each other and discuss what should be done and when. If you are a landlord, make sure you give correct notice before you or your contractors arrive.\nIf necessary, take steps to limit damage or loss before maintenance or repairs are done.",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1141,10 +1171,10 @@
   },
   {
     "chunk_index": 13,
-    "start_char": 5252,
-    "end_char": 5730,
-    "char_count": 477,
-    "text": "Allow a reasonable amount of time for routine maintenance work to be completed.\nComplete work as soon as reasonably possible if the problem is urgent and likely to cause injury to people or further damage to property.\nGet quotes and ensure costs are reasonable, especially if the other party will end up paying.\nKeep inconvenience for others to a minimum.\nClean up when the repairs or maintenance are finished.\nDiscuss a possible rent reduction until the repairs are completed.",
+    "start_char": 5204,
+    "end_char": 5663,
+    "char_count": 458,
+    "text": "or loss before maintenance or repairs are done.\nAllow a reasonable amount of time for routine maintenance work to be completed.\nComplete work as soon as reasonably possible if the problem is urgent and likely to cause injury to people or further damage to property.\nGet quotes and ensure costs are reasonable, especially if the other party will end up paying.\nKeep inconvenience for others to a minimum.\nClean up when the repairs or maintenance are finished.",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1156,10 +1186,10 @@
   },
   {
     "chunk_index": 14,
-    "start_char": 5730,
-    "end_char": 6174,
-    "char_count": 443,
-    "text": "Insurance in case of damage\nInsurance in case of damage\nInsuranceexplains about the importance of having insurance.\nBoth landlords and tenants can issue 14-day notice to remedy to fix damage\nBoth landlords and tenants can issue 14-day notice to remedy to fix damage\nIf a tenant or a landlord is required to fix something but does not, the other party can issue them with a 14-day notice to remedy. This gives them 14 days to get the work done.",
+    "start_char": 5614,
+    "end_char": 6109,
+    "char_count": 495,
+    "text": "up when the repairs or maintenance are finished.\nDiscuss a possible rent reduction until the repairs are completed.\nInsurance in case of damage\nInsurance in case of damage\nInsuranceexplains about the importance of having insurance.\nBoth landlords and tenants can issue 14-day notice to remedy to fix damage\nBoth landlords and tenants can issue 14-day notice to remedy to fix damage\nIf a tenant or a landlord is required to fix something but does not, the other party can issue them with a 14-day",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1171,10 +1201,10 @@
   },
   {
     "chunk_index": 15,
-    "start_char": 6174,
-    "end_char": 6621,
-    "char_count": 446,
-    "text": "Tenants cannot refuse to pay rent while waiting for the landlord to fix something, but can try to negotiate a temporary rent reduction with the landlord.\nDownload a 14-day notice to remedy(external link)\nThe Tenancy Tribunal can help resolve any problems\nThe Tenancy Tribunal can help resolve any problems\nIf either the landlord or tenant does not comply with a 14-day notice to remedy, the other party can apply to the Tenancy Tribunal for help.",
+    "start_char": 6060,
+    "end_char": 6480,
+    "char_count": 419,
+    "text": "not, the other party can issue them with a 14-day notice to remedy. This gives them 14 days to get the work done.\nTenants cannot refuse to pay rent while waiting for the landlord to fix something, but can try to negotiate a temporary rent reduction with the landlord.\nDownload a 14-day notice to remedy(external link)\nThe Tenancy Tribunal can help resolve any problems\nThe Tenancy Tribunal can help resolve any problems",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1186,10 +1216,10 @@
   },
   {
     "chunk_index": 16,
-    "start_char": 6621,
-    "end_char": 7061,
-    "char_count": 440,
-    "text": "Landlords can also apply directly to the Tribunal, without serving a 14-day notice to remedy first, if damage caused by the tenant is substantial.\nThe Tenancy Tribunal may order the party who caused the damage to repair it or pay compensation (taking depreciation into consideration). The Tribunal may even order the tenancy to be ended, no matter whether it is a periodic or fixed-term tenancy.\nTenancy Tribunal\nLast updated: 16 April 2026",
+    "start_char": 6433,
+    "end_char": 6906,
+    "char_count": 472,
+    "text": "Tenancy Tribunal can help resolve any problems\nIf either the landlord or tenant does not comply with a 14-day notice to remedy, the other party can apply to the Tenancy Tribunal for help.\nLandlords can also apply directly to the Tribunal, without serving a 14-day notice to remedy first, if damage caused by the tenant is substantial.\nThe Tenancy Tribunal may order the party who caused the damage to repair it or pay compensation (taking depreciation into consideration).",
     "source": {
       "file": "07_damage_repairs.txt",
       "title": "Damage and repairs",
@@ -1198,6 +1228,21 @@
       "retrieved": "2026-12-16"
     },
     "id": "07_damage_repairs-0016"
+  },
+  {
+    "chunk_index": 17,
+    "start_char": 6864,
+    "end_char": 7061,
+    "char_count": 197,
+    "text": "(taking depreciation into consideration). The Tribunal may even order the tenancy to be ended, no matter whether it is a periodic or fixed-term tenancy.\nTenancy Tribunal\nLast updated: 16 April 2026",
+    "source": {
+      "file": "07_damage_repairs.txt",
+      "title": "Damage and repairs",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/maintenance-and-inspections/damage-and-repairs/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "07_damage_repairs-0017"
   },
   {
     "chunk_index": 1,
@@ -1216,10 +1261,10 @@
   },
   {
     "chunk_index": 2,
-    "start_char": 476,
-    "end_char": 953,
-    "char_count": 476,
-    "text": "Quiet enjoyment\nLandlords can enter their rental properties for various reasons. If the landlord needs to enter the inside of a rental property (to do an inspection or to fix something, for example), they need to give the correct amount of notice or get the tenant’s permission. Otherwise, they may be committing an unlawful act.\nThe landlord can enter the property if they have a Tenancy Tribunal order allowing entry, or if there is an emergency, such as flooding or a fire.",
+    "start_char": 447,
+    "end_char": 946,
+    "char_count": 499,
+    "text": "is called \"quiet enjoyment\".\nQuiet enjoyment\nLandlords can enter their rental properties for various reasons. If the landlord needs to enter the inside of a rental property (to do an inspection or to fix something, for example), they need to give the correct amount of notice or get the tenant’s permission. Otherwise, they may be committing an unlawful act.\nThe landlord can enter the property if they have a Tenancy Tribunal order allowing entry, or if there is an emergency, such as flooding or a",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1231,10 +1276,10 @@
   },
   {
     "chunk_index": 3,
-    "start_char": 953,
-    "end_char": 1417,
-    "char_count": 463,
-    "text": "Landlords can enter the property for inspections\nLandlords can regularly inspect their rental properties. This helps make sure that:\neverything is in working order\nany damage to the property is identified, and\nthe property is being kept reasonably clean and tidy.\nSome insurance providers require the landlord to prove that regular property inspections are taking place.\nLandlords must follow certain rules when scheduling or conducting an inspection.\nInspections",
+    "start_char": 899,
+    "end_char": 1324,
+    "char_count": 424,
+    "text": "if there is an emergency, such as flooding or a fire.\nLandlords can enter the property for inspections\nLandlords can regularly inspect their rental properties. This helps make sure that:\neverything is in working order\nany damage to the property is identified, and\nthe property is being kept reasonably clean and tidy.\nSome insurance providers require the landlord to prove that regular property inspections are taking place.",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1246,10 +1291,10 @@
   },
   {
     "chunk_index": 4,
-    "start_char": 1405,
-    "end_char": 1871,
-    "char_count": 465,
-    "text": "Inspections\nLandlords can enter the property to fix something\nLandlords must give tenants at least 24 hours’ notice before they or their contractors enter the property to do any necessary repairs or maintenance. These repairs can be done between 8am and 7pm (or between 8am and 6pm for boarding houses).\nThe persons responsible for fixing and paying for repairs in a rental property will depend on exactly what needs to be repaired or maintained.\nDamage and repairs",
+    "start_char": 1277,
+    "end_char": 1709,
+    "char_count": 431,
+    "text": "regular property inspections are taking place.\nLandlords must follow certain rules when scheduling or conducting an inspection.\nInspections\nLandlords can enter the property to fix something\nLandlords must give tenants at least 24 hours’ notice before they or their contractors enter the property to do any necessary repairs or maintenance. These repairs can be done between 8am and 7pm (or between 8am and 6pm for boarding houses).",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1261,10 +1306,10 @@
   },
   {
     "chunk_index": 5,
-    "start_char": 1852,
-    "end_char": 2337,
-    "char_count": 484,
-    "text": "Damage and repairs\nAny repairs or maintenance that are not necessary, like cosmetic improvements, can only be done at an agreed time by the landlord and tenant.\nLandlords can enter the property to test for methamphetamine (\"meth\")\nLandlords can test properties for meth contamination during a tenancy, or have a qualified professional carry out detailed meth testing. In these cases, landlords must still provide the correct notice before they or their contractors enter the property.",
+    "start_char": 1663,
+    "end_char": 2083,
+    "char_count": 419,
+    "text": "(or between 8am and 6pm for boarding houses).\nThe persons responsible for fixing and paying for repairs in a rental property will depend on exactly what needs to be repaired or maintained.\nDamage and repairs\nAny repairs or maintenance that are not necessary, like cosmetic improvements, can only be done at an agreed time by the landlord and tenant.\nLandlords can enter the property to test for methamphetamine (\"meth\")",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1276,10 +1321,10 @@
   },
   {
     "chunk_index": 6,
-    "start_char": 2337,
-    "end_char": 2809,
-    "char_count": 471,
-    "text": "Guidelines on meth contamination\nLandlords must give tenants at least 48 hours’ notice before they or their contractors enter the property to test for meth contamination. For boarding houses, landlords must provide 24 hours’ notice before entering the boarding house room. Testing should be done between 8am and 7pm (or between 8am and 6pm for boarding houses).\nWhere there are existing tenants, the landlord must provide the test results within 7 days of receiving them.",
+    "start_char": 2037,
+    "end_char": 2508,
+    "char_count": 470,
+    "text": "property to test for methamphetamine (\"meth\")\nLandlords can test properties for meth contamination during a tenancy, or have a qualified professional carry out detailed meth testing. In these cases, landlords must still provide the correct notice before they or their contractors enter the property.\nGuidelines on meth contamination\nLandlords must give tenants at least 48 hours’ notice before they or their contractors enter the property to test for meth contamination.",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1291,10 +1336,10 @@
   },
   {
     "chunk_index": 7,
-    "start_char": 2809,
-    "end_char": 3301,
-    "char_count": 492,
-    "text": "Landlords must decontaminate properties affected by meth\nIf detailed testing indicates that a property is contaminated with meth, the landlord is required to decontaminate the property. Tenants may need to temporarily relocate while the decontamination is taking place. They should also consider how to manage any personal goods located in the property.\nGuidance on meth contamination\nThe landlord must give the tenants 24 hours’ notice before their or their contractors enter the property to",
+    "start_char": 2463,
+    "end_char": 2866,
+    "char_count": 402,
+    "text": "the property to test for meth contamination. For boarding houses, landlords must provide 24 hours’ notice before entering the boarding house room. Testing should be done between 8am and 7pm (or between 8am and 6pm for boarding houses).\nWhere there are existing tenants, the landlord must provide the test results within 7 days of receiving them.\nLandlords must decontaminate properties affected by meth",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1306,10 +1351,10 @@
   },
   {
     "chunk_index": 8,
-    "start_char": 3253,
-    "end_char": 3747,
-    "char_count": 493,
-    "text": "their or their contractors enter the property to undertake decontamination work. This should be done between 8am and 7pm (or between 8am and 6pm for boarding houses).\nLandlords must complete the decontamination work as soon as practicable. If possible, the landlord should provide the tenant with a schedule of works to inform them of the expected timeframes.\nLandlords must ask permission to conduct open homes\nIf a landlord intends to sell a property, they must notify the tenant in writing.",
+    "start_char": 2819,
+    "end_char": 3311,
+    "char_count": 492,
+    "text": "must decontaminate properties affected by meth\nIf detailed testing indicates that a property is contaminated with meth, the landlord is required to decontaminate the property. Tenants may need to temporarily relocate while the decontamination is taking place. They should also consider how to manage any personal goods located in the property.\nGuidance on meth contamination\nThe landlord must give the tenants 24 hours’ notice before their or their contractors enter the property to undertake",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1321,10 +1366,10 @@
   },
   {
     "chunk_index": 9,
-    "start_char": 3707,
-    "end_char": 4145,
-    "char_count": 437,
-    "text": "they must notify the tenant in writing. Landlords must ask permission from their tenants to have any professionals or potential buyers enter the property. Landlords cannot simply give notice to their tenants if they want to have an open home or show potential buyers through the house.\nTenants cannot unreasonably refuse access to landlords who intend to sell the property. However, tenants can set reasonable conditions for this access.",
+    "start_char": 3262,
+    "end_char": 3747,
+    "char_count": 484,
+    "text": "their contractors enter the property to undertake decontamination work. This should be done between 8am and 7pm (or between 8am and 6pm for boarding houses).\nLandlords must complete the decontamination work as soon as practicable. If possible, the landlord should provide the tenant with a schedule of works to inform them of the expected timeframes.\nLandlords must ask permission to conduct open homes\nIf a landlord intends to sell a property, they must notify the tenant in writing.",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1336,10 +1381,10 @@
   },
   {
     "chunk_index": 10,
-    "start_char": 4145,
-    "end_char": 4604,
-    "char_count": 458,
-    "text": "Landlords and tenants must understand their rights and responsibilities if a rental property is to be placed on the market for sale. These include permissions and conditions for access.\nSelling a rental property\nLandlords must ask permission to show potential tenants through the property\nA landlord may want to show potential tenants through the house before the final day of the tenancy. Landlords must ask permission from their current tenants to do this.",
+    "start_char": 3707,
+    "end_char": 4145,
+    "char_count": 437,
+    "text": "they must notify the tenant in writing. Landlords must ask permission from their tenants to have any professionals or potential buyers enter the property. Landlords cannot simply give notice to their tenants if they want to have an open home or show potential buyers through the house.\nTenants cannot unreasonably refuse access to landlords who intend to sell the property. However, tenants can set reasonable conditions for this access.",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1351,10 +1396,10 @@
   },
   {
     "chunk_index": 11,
-    "start_char": 4565,
-    "end_char": 5057,
-    "char_count": 491,
-    "text": "from their current tenants to do this. Landlords cannot simply give notice to their current tenants if they want to show potential tenants through the house.\nTenants cannot unreasonably refuse access to landlords who intend to show the property to potential tenants. However, tenants can set reasonable conditions for this access.\nEnding a tenancy\nLandlords can enter the grounds without giving notice\nLandlords do not need to give notice to come onto the land where the property is located.",
+    "start_char": 4098,
+    "end_char": 4535,
+    "char_count": 436,
+    "text": "can set reasonable conditions for this access.\nLandlords and tenants must understand their rights and responsibilities if a rental property is to be placed on the market for sale. These include permissions and conditions for access.\nSelling a rental property\nLandlords must ask permission to show potential tenants through the property\nA landlord may want to show potential tenants through the house before the final day of the tenancy.",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1366,10 +1411,10 @@
   },
   {
     "chunk_index": 12,
-    "start_char": 5012,
-    "end_char": 5466,
-    "char_count": 453,
-    "text": "onto the land where the property is located. Landlords can enter these grounds if:\nthe tenant has agreed for the landlord to perform maintenance tasks, or\nthe landlord is required to perform certain maintenance tasks.\nLandlords are responsible for some outside cleaning and maintenance tasks, so they will need to enter the grounds for these reasons. These include tasks such as washing the outside of a house, cleaning the gutters, or clearing hazards.",
+    "start_char": 4488,
+    "end_char": 4967,
+    "char_count": 478,
+    "text": "the house before the final day of the tenancy. Landlords must ask permission from their current tenants to do this. Landlords cannot simply give notice to their current tenants if they want to show potential tenants through the house.\nTenants cannot unreasonably refuse access to landlords who intend to show the property to potential tenants. However, tenants can set reasonable conditions for this access.\nEnding a tenancy\nLandlords can enter the grounds without giving notice",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1381,10 +1426,10 @@
   },
   {
     "chunk_index": 13,
-    "start_char": 5466,
-    "end_char": 5941,
-    "char_count": 474,
-    "text": "Landlords should avoid disrupting their tenants' quiet enjoyment of the property in these situations.\nLandlords must not use force to enter the property\nThe landlord must not use force, or threat of force, to enter or attempt to enter the property while the tenant, or anyone with the tenant’s permission, is inside. A landlord who does this commits an offence and is liable on conviction for a financial penalty or imprisonment.\nBoarding houses have special rules for entry",
+    "start_char": 4923,
+    "end_char": 5363,
+    "char_count": 439,
+    "text": "can enter the grounds without giving notice\nLandlords do not need to give notice to come onto the land where the property is located. Landlords can enter these grounds if:\nthe tenant has agreed for the landlord to perform maintenance tasks, or\nthe landlord is required to perform certain maintenance tasks.\nLandlords are responsible for some outside cleaning and maintenance tasks, so they will need to enter the grounds for these reasons.",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1396,10 +1441,10 @@
   },
   {
     "chunk_index": 14,
-    "start_char": 5905,
-    "end_char": 6388,
-    "char_count": 482,
-    "text": "houses have special rules for entry\nBoarding house tenancies have separate rules for when landlords can enter boarding house rooms and conduct inspections.\nDuring the boarding house tenancy\nTop tips for access\nAt the start of a tenancy\nAt the start of a tenancy\nFor both landlords and tenants\nRecognise some landlord/tenant situations need very clear agreement about access. For example where a landlord is a next door neighbour, lives on the same property or maintains the grounds.",
+    "start_char": 5318,
+    "end_char": 5783,
+    "char_count": 464,
+    "text": "need to enter the grounds for these reasons. These include tasks such as washing the outside of a house, cleaning the gutters, or clearing hazards.\nLandlords should avoid disrupting their tenants' quiet enjoyment of the property in these situations.\nLandlords must not use force to enter the property\nThe landlord must not use force, or threat of force, to enter or attempt to enter the property while the tenant, or anyone with the tenant’s permission, is inside.",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1411,10 +1456,10 @@
   },
   {
     "chunk_index": 15,
-    "start_char": 6388,
-    "end_char": 6868,
-    "char_count": 479,
-    "text": "Discuss any specific access requirements, such as suitable times or days.\nFor landlords\nMention any plans for future maintenance.\nDuring a tenancy\nDuring a tenancy\nFor landlords\nDiscuss plans with your tenant if you want to renovate inside the property during the tenancy.\nGet your tenants' agreement first if you are planning any property renovations. You should consider giving a courtesy notice before your visit even if you do not need one to enter the grounds of a property.",
+    "start_char": 5735,
+    "end_char": 6198,
+    "char_count": 462,
+    "text": "anyone with the tenant’s permission, is inside. A landlord who does this commits an offence and is liable on conviction for a financial penalty or imprisonment.\nBoarding houses have special rules for entry\nBoarding house tenancies have separate rules for when landlords can enter boarding house rooms and conduct inspections.\nDuring the boarding house tenancy\nTop tips for access\nAt the start of a tenancy\nAt the start of a tenancy\nFor both landlords and tenants",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1426,10 +1471,10 @@
   },
   {
     "chunk_index": 16,
-    "start_char": 6819,
-    "end_char": 7300,
-    "char_count": 480,
-    "text": "not need one to enter the grounds of a property. You must get your tenants' agreement first if your renovations could cause disruption (such as house painting).\nFor tenants\nContact your landlord immediately if you have concerns about the access time or your circumstances change. Landlords can enter the property as long as they have given the right notice. If this time is no longer suitable, you can negotiate another access time.\nAt the end of a tenancy\nAt the end of a tenancy",
+    "start_char": 6154,
+    "end_char": 6566,
+    "char_count": 411,
+    "text": "of a tenancy\nFor both landlords and tenants\nRecognise some landlord/tenant situations need very clear agreement about access. For example where a landlord is a next door neighbour, lives on the same property or maintains the grounds.\nDiscuss any specific access requirements, such as suitable times or days.\nFor landlords\nMention any plans for future maintenance.\nDuring a tenancy\nDuring a tenancy\nFor landlords",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1441,10 +1486,10 @@
   },
   {
     "chunk_index": 17,
-    "start_char": 7255,
-    "end_char": 7609,
-    "char_count": 354,
-    "text": "the end of a tenancy\nAt the end of a tenancy\nFor both tenants and landlords\nMake sure all keys have been returned to the landlord.\nBring and complete a bond refund form.\nCheck what your rights and responsibilities are when a tenancy is ending.\nWhat to do at the end of a tenancy\nRefunding bond\nYour rights and responsibilities\nLast updated: 20 April 2026",
+    "start_char": 6518,
+    "end_char": 6992,
+    "char_count": 473,
+    "text": "During a tenancy\nDuring a tenancy\nFor landlords\nDiscuss plans with your tenant if you want to renovate inside the property during the tenancy.\nGet your tenants' agreement first if you are planning any property renovations. You should consider giving a courtesy notice before your visit even if you do not need one to enter the grounds of a property. You must get your tenants' agreement first if your renovations could cause disruption (such as house painting).\nFor tenants",
     "source": {
       "file": "08_property_access.txt",
       "title": "Access to the rental property",
@@ -1453,6 +1498,36 @@
       "retrieved": "2026-12-16"
     },
     "id": "08_property_access-0017"
+  },
+  {
+    "chunk_index": 18,
+    "start_char": 6943,
+    "end_char": 7425,
+    "char_count": 481,
+    "text": "disruption (such as house painting).\nFor tenants\nContact your landlord immediately if you have concerns about the access time or your circumstances change. Landlords can enter the property as long as they have given the right notice. If this time is no longer suitable, you can negotiate another access time.\nAt the end of a tenancy\nAt the end of a tenancy\nFor both tenants and landlords\nMake sure all keys have been returned to the landlord.\nBring and complete a bond refund form.",
+    "source": {
+      "file": "08_property_access.txt",
+      "title": "Access to the rental property",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/maintenance-and-inspections/access/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "08_property_access-0018"
+  },
+  {
+    "chunk_index": 19,
+    "start_char": 7376,
+    "end_char": 7609,
+    "char_count": 233,
+    "text": "landlord.\nBring and complete a bond refund form.\nCheck what your rights and responsibilities are when a tenancy is ending.\nWhat to do at the end of a tenancy\nRefunding bond\nYour rights and responsibilities\nLast updated: 20 April 2026",
+    "source": {
+      "file": "08_property_access.txt",
+      "title": "Access to the rental property",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/maintenance-and-inspections/access/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "08_property_access-0019"
   },
   {
     "chunk_index": 1,
@@ -1501,10 +1576,10 @@
   },
   {
     "chunk_index": 4,
-    "start_char": 1251,
+    "start_char": 1243,
     "end_char": 1738,
-    "char_count": 486,
-    "text": "information for property inspections\nThe tenant does not have to be present during inspections, but the landlord should ask if they want to be. If the tenant is not going to be present, the landlord can ask them to leave a note of any specific things they want checked. This can help alert the landlord to any maintenance issues.\nThe landlord should always bring a camera and the property inspection report that was completed at the start of the tenancy (part of the tenancy agreement).",
+    "char_count": 494,
+    "text": "General information for property inspections\nThe tenant does not have to be present during inspections, but the landlord should ask if they want to be. If the tenant is not going to be present, the landlord can ask them to leave a note of any specific things they want checked. This can help alert the landlord to any maintenance issues.\nThe landlord should always bring a camera and the property inspection report that was completed at the start of the tenancy (part of the tenancy agreement).",
     "source": {
       "file": "09_inspections.txt",
       "title": "Inspections",
@@ -1546,10 +1621,10 @@
   },
   {
     "chunk_index": 7,
-    "start_char": 2513,
-    "end_char": 3009,
-    "char_count": 495,
-    "text": "If a reinspection is required\nIf the landlord has agreed with the tenant that they will fix something or clean something by a certain date and they need to go back to make sure they have done it, the landlord can reinspect the property by giving the tenant the correct amount of notice (48 hours as above, or 24 hours for boarding houses).\nMaking the rental safer for young children\nWhether you are a tenant or a landlord, you can play a part in making your rental home safer for young children.",
+    "start_char": 2494,
+    "end_char": 2896,
+    "char_count": 401,
+    "text": "meth contamination\nIf a reinspection is required\nIf the landlord has agreed with the tenant that they will fix something or clean something by a certain date and they need to go back to make sure they have done it, the landlord can reinspect the property by giving the tenant the correct amount of notice (48 hours as above, or 24 hours for boarding houses).\nMaking the rental safer for young children",
     "source": {
       "file": "09_inspections.txt",
       "title": "Inspections",
@@ -1561,10 +1636,10 @@
   },
   {
     "chunk_index": 8,
-    "start_char": 2966,
-    "end_char": 3392,
-    "char_count": 425,
-    "text": "your rental home safer for young children. Start by going through the home to identify any blinds or curtains with long or looped cords that are within a child's reach or near furniture they can climb on.\nThe rental home can be made safer for young children by replacing or removing any window coverings with cords, using a tension device to keep cords safe, retrofit cords to make them safer and keep all cords out of reach.",
+    "start_char": 2853,
+    "end_char": 3352,
+    "char_count": 499,
+    "text": "Making the rental safer for young children\nWhether you are a tenant or a landlord, you can play a part in making your rental home safer for young children. Start by going through the home to identify any blinds or curtains with long or looped cords that are within a child's reach or near furniture they can climb on.\nThe rental home can be made safer for young children by replacing or removing any window coverings with cords, using a tension device to keep cords safe, retrofit cords to make them",
     "source": {
       "file": "09_inspections.txt",
       "title": "Inspections",
@@ -1576,10 +1651,10 @@
   },
   {
     "chunk_index": 9,
-    "start_char": 3392,
-    "end_char": 3838,
-    "char_count": 445,
-    "text": "Tension devices (also known as \"cord tensioners\") are available from hardware or window furnishing stores. This is a minor change that is cost-effective and can make a great difference towards safer homes for children.\nMore information on Blinds and window shades with cords(external link)– Product Safety New Zealand\nIf you are a tenant and want to install a cord tensioner or a cord cleat, you can make a minor change request to your landlord.",
+    "start_char": 3305,
+    "end_char": 3710,
+    "char_count": 404,
+    "text": "to keep cords safe, retrofit cords to make them safer and keep all cords out of reach.\nTension devices (also known as \"cord tensioners\") are available from hardware or window furnishing stores. This is a minor change that is cost-effective and can make a great difference towards safer homes for children.\nMore information on Blinds and window shades with cords(external link)– Product Safety New Zealand",
     "source": {
       "file": "09_inspections.txt",
       "title": "Inspections",
@@ -1591,10 +1666,10 @@
   },
   {
     "chunk_index": 10,
-    "start_char": 3792,
+    "start_char": 3661,
     "end_char": 4098,
-    "char_count": 306,
-    "text": "make a minor change request to your landlord. Landlords must not decline a request for a minor change and have 21 days to respond. If you are a property manager or landlord, you can include a safety check in your regular property inspections.\nMaking changes to a rental property\nLast updated: 20 April 2026",
+    "char_count": 437,
+    "text": "cords(external link)– Product Safety New Zealand\nIf you are a tenant and want to install a cord tensioner or a cord cleat, you can make a minor change request to your landlord. Landlords must not decline a request for a minor change and have 21 days to respond. If you are a property manager or landlord, you can include a safety check in your regular property inspections.\nMaking changes to a rental property\nLast updated: 20 April 2026",
     "source": {
       "file": "09_inspections.txt",
       "title": "Inspections",
@@ -1651,10 +1726,10 @@
   },
   {
     "chunk_index": 4,
-    "start_char": 1317,
+    "start_char": 1269,
     "end_char": 1756,
-    "char_count": 438,
-    "text": "know how and when you can enter the tenant’s house\ngive proper notice before doing repairs and maintenance\ntalk to the tenant before starting repairs or maintenance that involve noise or fumes.\nIf you’re a tenant:\ntry not to make too much noise\ndon’t disturb other tenants or neighbours\nremember that the landlord has the same right as anyone else to knock on the door and speak to you (unless this happens so often it becomes harassment)",
+    "char_count": 486,
+    "text": "tenant’s home – respect their peace and privacy\nknow how and when you can enter the tenant’s house\ngive proper notice before doing repairs and maintenance\ntalk to the tenant before starting repairs or maintenance that involve noise or fumes.\nIf you’re a tenant:\ntry not to make too much noise\ndon’t disturb other tenants or neighbours\nremember that the landlord has the same right as anyone else to knock on the door and speak to you (unless this happens so often it becomes harassment)",
     "source": {
       "file": "10_quiet_enjoyment.txt",
       "title": "Quiet enjoyment",
@@ -1666,10 +1741,10 @@
   },
   {
     "chunk_index": 5,
-    "start_char": 1756,
+    "start_char": 1711,
     "end_char": 1932,
-    "char_count": 176,
-    "text": "allow access for necessary repairs, if the landlord gives the correct notice\nallow reasonable access for viewings by potential tenants or buyers.\nLast updated: 04 February 2022",
+    "char_count": 221,
+    "text": "this happens so often it becomes harassment)\nallow access for necessary repairs, if the landlord gives the correct notice\nallow reasonable access for viewings by potential tenants or buyers.\nLast updated: 04 February 2022",
     "source": {
       "file": "10_quiet_enjoyment.txt",
       "title": "Quiet enjoyment",
@@ -1678,5 +1753,245 @@
       "retrieved": "2026-12-16"
     },
     "id": "10_quiet_enjoyment-0005"
+  },
+  {
+    "chunk_index": 1,
+    "start_char": 0,
+    "end_char": 477,
+    "char_count": 477,
+    "text": "Landlords can charge a bond to cover potential costs during the tenancy. Find out about the types of bonds landlords can charge and what each one is for.\nThere are 2 different types of bonds a landlord can charge:\na general bond\na pet bond.\nThere are different rules around each type of bond, including when landlords can charge a bond, how much they can charge and what it is used for.\nIf you are a landlord, you can lodge the bond in Bond Hub or property management software.",
+    "source": {
+      "file": "11_charging_a_bond.txt",
+      "title": "Charging a bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "11_charging_a_bond-0001"
+  },
+  {
+    "chunk_index": 1,
+    "start_char": 0,
+    "end_char": 420,
+    "char_count": 419,
+    "text": "Landlords can charge a general bond when tenants move into a property. Find out when they can charge a general bond, what it covers and how much they can charge.\nLandlords can charge a general bond if they choose to. If they charge a general bond, the tenant must pay this at the start of a tenancy.\nWhat a general bond covers\nA general bond covers:\ndamage to the property\nany claim relating to the tenancy\nunpaid rent.",
+    "source": {
+      "file": "12_charging_a_general_bond.txt",
+      "title": "Charging a general bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-general-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "12_charging_a_general_bond-0001"
+  },
+  {
+    "chunk_index": 2,
+    "start_char": 373,
+    "end_char": 868,
+    "char_count": 494,
+    "text": "any claim relating to the tenancy\nunpaid rent.\nTenants who have looked after the house, paid rent in full and paid any amounts owing should get a refund of their general bond when their tenancy ends.\nFor more information on the types of damage, who is responsible and how much can be charged for it, check the section ‘Damages and repairs’.\nDamage and repairs\nIf tenants live with another tenant who has a pet\nTenants could live with another tenant who has the landlord’s consent to keep a pet.",
+    "source": {
+      "file": "12_charging_a_general_bond.txt",
+      "title": "Charging a general bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-general-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "12_charging_a_general_bond-0002"
+  },
+  {
+    "chunk_index": 3,
+    "start_char": 822,
+    "end_char": 1307,
+    "char_count": 484,
+    "text": "who has the landlord’s consent to keep a pet. If so, all tenants named on the tenancy agreement are responsible for paying for any pet-related damage.\nTheir general bond can also be used to cover pet-related damage.\nPet-related damage\nHow much landlords can charge for a general bond\nIf a landlord chooses to charge a general bond, the most they can charge is 4 weeks’ rent.\nFor example, if the rent is $500 a week, the maximum bond they can charge is $2,000.\nWhat can be used as bond",
+    "source": {
+      "file": "12_charging_a_general_bond.txt",
+      "title": "Charging a general bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-general-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "12_charging_a_general_bond-0003"
+  },
+  {
+    "chunk_index": 4,
+    "start_char": 1260,
+    "end_char": 1753,
+    "char_count": 492,
+    "text": "can charge is $2,000.\nWhat can be used as bond\nOnly a bond payment (money) is allowed.\nLandlords cannot ask for other types of security as a bond payment. This means they cannot ask for:\na tenant's credit card details\naccess to a tenant's bank account\npersonal items like a car or laptop as a guarantee.\nIf the landlord asks for a guarantor\nThe landlord can also ask the tenant for a guarantor to sign the tenancy agreement. This could be for reasons like if the tenant:\nis aged 17 or younger",
+    "source": {
+      "file": "12_charging_a_general_bond.txt",
+      "title": "Charging a general bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-general-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "12_charging_a_general_bond-0004"
+  },
+  {
+    "chunk_index": 5,
+    "start_char": 1711,
+    "end_char": 2162,
+    "char_count": 450,
+    "text": "like if the tenant:\nis aged 17 or younger\nis a first-time renter without a credit history\nhas not had a previous rental with references.\nA guarantor is often a parent or guardian.\nThey are a person who agrees (that is, guarantees) to pay for all outstanding tenancy costs, including unpaid rent or damages. The guarantor can specify in the guarantor’s agreement what tenancy costs they are not responsible for.\nA guarantor must:\nbe 18 years and older",
+    "source": {
+      "file": "12_charging_a_general_bond.txt",
+      "title": "Charging a general bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-general-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "12_charging_a_general_bond-0005"
+  },
+  {
+    "chunk_index": 6,
+    "start_char": 2117,
+    "end_char": 2569,
+    "char_count": 451,
+    "text": "for.\nA guarantor must:\nbe 18 years and older\nagree to take responsibility if the tenant will not or cannot meet their tenancy requirements. For example, if rent is unpaid or there is any damage to the property\nsign the tenancy agreement, and\nbe easy to contact if there are issues during the tenancy.\nIt is important the guarantor understands the tenancy requirements and what they agree to pay for, if required.\nOnce a landlord charges a general bond",
+    "source": {
+      "file": "12_charging_a_general_bond.txt",
+      "title": "Charging a general bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-general-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "12_charging_a_general_bond-0006"
+  },
+  {
+    "chunk_index": 7,
+    "start_char": 2520,
+    "end_char": 2854,
+    "char_count": 334,
+    "text": "required.\nOnce a landlord charges a general bond\nThe tenant needs to pay the bond and the landlord must lodge (deposit) it with Tenancy Services. If you are a landlord, you can lodge the bond with Bond Hub or property management software.\nBond Hub(external link)\nPaying a bond\nRelated links\nRefunding a bond\nLast updated: 29 June 2026",
+    "source": {
+      "file": "12_charging_a_general_bond.txt",
+      "title": "Charging a general bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-general-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "12_charging_a_general_bond-0007"
+  },
+  {
+    "chunk_index": 1,
+    "start_char": 0,
+    "end_char": 437,
+    "char_count": 436,
+    "text": "Landlords can charge a pet bond if they have given consent for the tenant to keep a pet at the property. Find out when they can charge a pet bond, what it covers and how much they can charge.\nWhen landlords can charge a pet bond\nLandlords can charge a pet bond if:\nthe tenant started keeping a pet on or after 1 December 2025\nthe landlord has given consent to the tenant to keep that pet\nit is a condition of the landlord’s consent, and",
+    "source": {
+      "file": "13_charging_a_pet_bond.txt",
+      "title": "Charging a pet bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "13_charging_a_pet_bond-0001"
+  },
+  {
+    "chunk_index": 2,
+    "start_char": 388,
+    "end_char": 855,
+    "char_count": 466,
+    "text": "it is a condition of the landlord’s consent, and\nthe bond is clearly identified as a pet bond in documentation and receipts.\nPet bonds cannot be charged for disability assist dogs. Find out more about what can be considered a pet.\nWhat is a pet\nIf a landlord charges a pet bond when there is no pet being kept at the property, they could receive a penalty of up to $1,500.\nTenants who had a pet before 1 December 2025\nPet bonds came into effect from 1 December 2025.",
+    "source": {
+      "file": "13_charging_a_pet_bond.txt",
+      "title": "Charging a pet bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "13_charging_a_pet_bond-0002"
+  },
+  {
+    "chunk_index": 3,
+    "start_char": 806,
+    "end_char": 1294,
+    "char_count": 487,
+    "text": "Pet bonds came into effect from 1 December 2025. If a tenant started keeping a pet before this date, there are different rules that apply.\nPet rules to 30 November 2025\nWhat a pet bond covers\nA pet bond is used to cover any pet-related damage that is more than fair wear and tear. All tenants named on the tenancy agreement are responsible for paying any pet-related damage.\nPet-related damage\nIf the tenant agrees, or it is ordered by the Tenancy Tribunal, it can also be used to cover:",
+    "source": {
+      "file": "13_charging_a_pet_bond.txt",
+      "title": "Charging a pet bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "13_charging_a_pet_bond-0003"
+  },
+  {
+    "chunk_index": 4,
+    "start_char": 1246,
+    "end_char": 1713,
+    "char_count": 466,
+    "text": "Tenancy Tribunal, it can also be used to cover:\nnon-pet-related damage\nrent arrears or\nother tenancy costs.\nHow much landlords can charge for pet bond\nLandlords can charge a maximum of 2 weeks’ rent.\nLandlords can only charge 1 pet bond per tenancy. This means if a tenant got consent for 2 or more pets, only 1 pet bond can be charged.\nIf a landlord charges more than 2 weeks’ rent, they could receive a penalty of up to $3,000.\nIf the landlord asks for a guarantor",
+    "source": {
+      "file": "13_charging_a_pet_bond.txt",
+      "title": "Charging a pet bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "13_charging_a_pet_bond-0004"
+  },
+  {
+    "chunk_index": 5,
+    "start_char": 1665,
+    "end_char": 2136,
+    "char_count": 470,
+    "text": "to $3,000.\nIf the landlord asks for a guarantor\nThe landlord can also ask the tenant for a guarantor to sign the tenancy agreement. This could be for reasons such as if the tenant:\nis aged 17 or younger\nis a first-time renter without a credit history\nhas not had a previous rental with references.\nA guarantor is often a parent or guardian.\nThey are a person who agrees (that is, guarantees) to pay for all outstanding tenancy costs, including unpaid pet-related damage.",
+    "source": {
+      "file": "13_charging_a_pet_bond.txt",
+      "title": "Charging a pet bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "13_charging_a_pet_bond-0005"
+  },
+  {
+    "chunk_index": 6,
+    "start_char": 2092,
+    "end_char": 2530,
+    "char_count": 437,
+    "text": "costs, including unpaid pet-related damage. The guarantor can specify in the guarantor’s agreement what tenancy costs they are not responsible for.\nA guarantor must:\nbe 18 years and older\nagree to take responsibility if the tenant will not or cannot meet their tenancy requirements. For example, if there is any pet-related damage to the property\nsign the tenancy agreement, and\nbe easy to contact if there are issues during the tenancy.",
+    "source": {
+      "file": "13_charging_a_pet_bond.txt",
+      "title": "Charging a pet bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "13_charging_a_pet_bond-0006"
+  },
+  {
+    "chunk_index": 7,
+    "start_char": 2482,
+    "end_char": 2979,
+    "char_count": 496,
+    "text": "contact if there are issues during the tenancy.\nIt is important the guarantor understands the tenancy requirements and what they are agreeing to pay for, if required.\nOnce a landlord charges a pet bond\nThe tenant needs to pay the bond and the landlord needs to lodge (deposit) it with Tenancy Services. If you are a landlord, you can lodge the bond with Bond Hub or property management software.\nBond Hub(external link)\nPaying a bond\nRelated links\nIncreasing or decreasing a bond\nRefunding a bond",
+    "source": {
+      "file": "13_charging_a_pet_bond.txt",
+      "title": "Charging a pet bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "13_charging_a_pet_bond-0007"
+  },
+  {
+    "chunk_index": 8,
+    "start_char": 2930,
+    "end_char": 3005,
+    "char_count": 75,
+    "text": "Increasing or decreasing a bond\nRefunding a bond\nLast updated: 29 June 2026",
+    "source": {
+      "file": "13_charging_a_pet_bond.txt",
+      "title": "Charging a pet bond",
+      "source": "Tenancy Services, New Zealand Ministry of Business, Innovation and Employment",
+      "source_url": "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/",
+      "retrieved": "2026-12-16"
+    },
+    "id": "13_charging_a_pet_bond-0008"
   }
 ]

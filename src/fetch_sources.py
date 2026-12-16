@@ -9,6 +9,9 @@ REPO = Path(r"C:\Users\53544\Documents\nz-tenancy-qa")
 RAW = REPO / "data" / "raw"
 SOURCES = [
     ("01_bond_lodgement.txt", "Lodging a bond", "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/about-lodging-a-bond/"),
+    ("11_charging_a_bond.txt", "Charging a bond", "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/"),
+    ("12_charging_a_general_bond.txt", "Charging a general bond", "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-general-bond/"),
+    ("13_charging_a_pet_bond.txt", "Charging a pet bond", "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/charging-a-bond/charging-a-pet-bond/"),
     ("02_bond_refund.txt", "Refunding a general bond", "https://www.tenancy.govt.nz/rent-bond-and-bills/bond/refunding-a-bond/refunding-a-general-bond/"),
     ("03_rent_increases.txt", "Rent increases and reductions", "https://www.tenancy.govt.nz/rent-bond-and-bills/rent/increasing-rent/"),
     ("04_ending_notice.txt", "Giving notice to end a tenancy", "https://www.tenancy.govt.nz/ending-a-tenancy/giving-notice-to-end-tenancy/"),
